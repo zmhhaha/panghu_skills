@@ -1,0 +1,65 @@
+{
+  "audio_guidance_skill_created": false,
+  "existing_framework_checks": [
+    {
+      "scope": "RIFF/WAV PCM boundary, complete frame bytes, rate/channels/sample width/duration",
+      "source_file_sha256": "2d9ff6e815174326cd1a584af3e6b6fadcc9a2cbb574c6825636373cf07941e5",
+      "source_path": "video_workbench/speech.py",
+      "symbol": "inspect_wav",
+      "source_git_sha256": "07775b65abc218f08f5507b2046f299e885f69eb9aec18942194a88fee753000",
+      "source_file_sha256_scope": "export_checkout_bytes"
+    },
+    {
+      "scope": "source narration and retained recording identity; voice/model consistency",
+      "source_file_sha256": "ba22a149e4464af64ea185460ad8680fb667b351efa8164fb9b0fff994acd733",
+      "source_path": "video_workbench/film_creation_store.py",
+      "symbol": "FilmCreationStore._recordings",
+      "source_git_sha256": "fd77a1abaecfb30e2cd1c8f3b0035cecfec9c43f01e52b096afac30236e65da0",
+      "source_file_sha256_scope": "export_checkout_bytes"
+    },
+    {
+      "scope": "actual delivery-only 48000Hz stereo PCM mixing and sample count",
+      "source_file_sha256": "a7a1ce8ec6d5cb13cabcd04f34d7ac04846696f045ee0d44b3f16b3031127642",
+      "source_path": "video_workbench/hyperframes_film_audio.py",
+      "symbol": "mix_film_audio",
+      "source_git_sha256": "330d93b9384111d537f2bdbae59af6d92cb560f831044d0e06103a417e182d56",
+      "source_file_sha256_scope": "export_checkout_bytes"
+    },
+    {
+      "scope": "H264/AAC, 24fps/48kHz, zero starts, exact matching duration and full decode",
+      "source_file_sha256": "d4bea0795e0c9917da6addb7a5a86b9c7c6105d192e1da84b6c407f70b0f3972",
+      "source_path": "video_workbench/hyperframes_film_export.py",
+      "symbol": "export_film_browser_bundle",
+      "source_git_sha256": "e39fc5e62a9ac378c75fe17907e818e41634d98046eb703a54bdbe3cb8199c72",
+      "source_file_sha256_scope": "export_checkout_bytes"
+    },
+    {
+      "scope": "external snapshot/runtime and export receipt binding",
+      "source_file_sha256": "a9edd080beb69801bc76f4459cbd7b331ef569ce3c47c977bce2cd7ac6b007e4",
+      "source_path": "video_workbench/film_render_adapter.py",
+      "symbol": "validate_film_render_result",
+      "source_git_sha256": "3733d70a47331160509b25b93b2d7f160d7ca86f2b29de4f3a7024c283ba61ea",
+      "source_file_sha256_scope": "export_checkout_bytes"
+    },
+    {
+      "scope": "explicit owner verification of exact timing anchors in the motion workflow",
+      "source_file_sha256": "13152229e32e81e36d281b52e04e16d54d9ca838705625d501c1110eee9a0361",
+      "source_path": "video_workbench/motion_timing.py",
+      "symbol": "MotionTiming.save",
+      "source_git_sha256": "e24c1fdddc9c76a2e3073b1747de2a3d7110e21bf92dca4ae41bbf53b7591c35",
+      "source_file_sha256_scope": "export_checkout_bytes"
+    }
+  ],
+  "llm_audio_review_exists": false,
+  "not_claimed": [
+    "hearing audio",
+    "voice naturalness",
+    "pronunciation correctness",
+    "whole-film artistic acceptance",
+    "continuous playback review",
+    "semantic speech-event synchronization"
+  ],
+  "runtime_connected": false,
+  "schema": "panghu.skills.production-audio-scope.v1",
+  "source_commit": "84c2f00018b0fea00fba42cc627efee20f082208"
+}

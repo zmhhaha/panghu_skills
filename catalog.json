@@ -1,0 +1,302 @@
+{
+  "schema": "panghu.skills.catalog.v1",
+  "content_stage": "original_evaluation_content_extraction",
+  "source_repository": "https://github.com/zmhhaha/panghu_agent",
+  "source_commit": "84c2f00018b0fea00fba42cc627efee20f082208",
+  "runtime_connected": false,
+  "skills": [
+    {
+      "id": "picture-learning-review",
+      "purpose": "evaluation",
+      "domain": "visual-media",
+      "business_group": "reference-learning",
+      "path": "skills/evaluation/picture-learning-review",
+      "source_commit": "84c2f00018b0fea00fba42cc627efee20f082208",
+      "runtime_connected": false,
+      "files": [
+        {
+          "path": "skills/evaluation/picture-learning-review/provenance.json",
+          "sha256": "8e69e0a7cd4f782f9b1b8bdb3c19fd82d84433b3ec6bc6ce3e7e7d9fa539f82b",
+          "bytes": 10465
+        },
+        {
+          "path": "skills/evaluation/picture-learning-review/references/guidance.md",
+          "sha256": "78d9bc3d765e11dbad3288bf87191cfb29c7bd3ab9392064c1c4277cbb6be4b7",
+          "bytes": 556
+        },
+        {
+          "path": "skills/evaluation/picture-learning-review/SKILL.md",
+          "sha256": "647a33da6850030411fbd7a12f9bc3237d4be62fed5cbe20c68c6d3e75252a4a",
+          "bytes": 585
+        }
+      ]
+    },
+    {
+      "id": "video-learning-review",
+      "purpose": "evaluation",
+      "domain": "visual-media",
+      "business_group": "reference-learning",
+      "path": "skills/evaluation/video-learning-review",
+      "source_commit": "84c2f00018b0fea00fba42cc627efee20f082208",
+      "runtime_connected": false,
+      "files": [
+        {
+          "path": "skills/evaluation/video-learning-review/provenance.json",
+          "sha256": "b3529e042beb97c1a81aca21fa3292137440fa48bb26c261ec7f724472a83d9f",
+          "bytes": 8945
+        },
+        {
+          "path": "skills/evaluation/video-learning-review/references/guidance.md",
+          "sha256": "c90ddfd2b998783e9577fe5ffc352bcf73757bbdeb6445884d61e9bad12e5f6e",
+          "bytes": 617
+        },
+        {
+          "path": "skills/evaluation/video-learning-review/SKILL.md",
+          "sha256": "403957338bdc30a8f60ded5b810ef11e466357476134aff659f30d2ee3dc506e",
+          "bytes": 585
+        }
+      ]
+    },
+    {
+      "id": "effect-review",
+      "purpose": "evaluation",
+      "domain": "visual-media",
+      "business_group": "animation-laboratory",
+      "path": "skills/evaluation/effect-review",
+      "source_commit": "84c2f00018b0fea00fba42cc627efee20f082208",
+      "runtime_connected": false,
+      "files": [
+        {
+          "path": "skills/evaluation/effect-review/provenance.json",
+          "sha256": "3994b229afbe9a8aa5af3cfa9e8aa1381b250fcc9e91b0c6ddf0c455f4850317",
+          "bytes": 10332
+        },
+        {
+          "path": "skills/evaluation/effect-review/references/guidance.md",
+          "sha256": "d35ccb008694aba654c7570ffae834cc4a1460d17b0257eee09e408cae100854",
+          "bytes": 1218
+        },
+        {
+          "path": "skills/evaluation/effect-review/SKILL.md",
+          "sha256": "12dfaa273c2d5048209fecde4349e4370fcdb9e7f41ff0f57d97e32791d76364",
+          "bytes": 685
+        }
+      ]
+    },
+    {
+      "id": "capability-review",
+      "purpose": "evaluation",
+      "domain": "visual-media",
+      "business_group": "animation-laboratory",
+      "path": "skills/evaluation/capability-review",
+      "source_commit": "84c2f00018b0fea00fba42cc627efee20f082208",
+      "runtime_connected": false,
+      "files": [
+        {
+          "path": "skills/evaluation/capability-review/provenance.json",
+          "sha256": "b6b5dae6db3caca340b401e379977accb297e87addc75adb34646c2988f8d47a",
+          "bytes": 14596
+        },
+        {
+          "path": "skills/evaluation/capability-review/references/guidance.md",
+          "sha256": "bb18b24fd6b1be7b29bfe374465549a3e6dea132dcc75d4854ac9629f08a8d19",
+          "bytes": 944
+        },
+        {
+          "path": "skills/evaluation/capability-review/SKILL.md",
+          "sha256": "00d24e6ce593f4ef5f28c40f42974fac3ed24f89f28a303b0bfc3df83602fc30",
+          "bytes": 707
+        }
+      ]
+    },
+    {
+      "id": "production-review",
+      "purpose": "evaluation",
+      "domain": "visual-media",
+      "business_group": "formal-production",
+      "path": "skills/evaluation/production-review",
+      "source_commit": "84c2f00018b0fea00fba42cc627efee20f082208",
+      "runtime_connected": false,
+      "files": [
+        {
+          "path": "skills/evaluation/production-review/provenance.json",
+          "sha256": "94e870b0b60ea2aaf2b29d628a04c0a5a13e98a6681aead2e5b1202959c5c043",
+          "bytes": 6851
+        },
+        {
+          "path": "skills/evaluation/production-review/references/guidance.md",
+          "sha256": "6da49dc59bc4072e1c53d9a0a751fe6bfd9beae3aa42973d0563199779774877",
+          "bytes": 1995
+        },
+        {
+          "path": "skills/evaluation/production-review/SKILL.md",
+          "sha256": "12403bd5563a62141754b052a18422b87e929e8a9655f415cd3e2826ad82d062",
+          "bytes": 324
+        }
+      ]
+    }
+  ],
+  "baseline_files": [
+    {
+      "path": "baselines/lab/source-84c2f000/agent_service/profiles/video_animation_method.py",
+      "sha256": "5496c0ea7cdfcf5a8731e9adc22e5414404ec6265594ea6f5cdc0906f15ba01f",
+      "bytes": 18600
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/agent_service/profiles/video_animation_skill_method.py",
+      "sha256": "2be96cc7729c4c4ef08f83cf695eac0c1c6438c84bfdb5b72514a1c95c50d023",
+      "bytes": 13496
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/agent_service/profiles/video_picture_learning.py",
+      "sha256": "0709fbad0c745865ea82c844b264f1c94e8ba93b49bdbaf928c406b076424e38",
+      "bytes": 16739
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/agent_service/profiles/video_reference_learning.py",
+      "sha256": "ac9f079c8b42b309e299a4c95514bd39c285ca1cded601af3865f5e56da1e5a8",
+      "bytes": 24375
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/agent_service/reference_observation_contract.py",
+      "sha256": "f9f9213be0959181c5fd4c3cb02648d3bee45f8568a374759b4000e7e599454b",
+      "bytes": 8813
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/agent_service/resources/animation-method-v5/CONTRACT.md",
+      "sha256": "32131da9ce9895a4dd748b1fcdbebc521850a1bb2047b8045220c125ff37a8b3",
+      "bytes": 18101
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/agent_service/resources/animation-method-v5/LICENSE",
+      "sha256": "8d70f8152f206ed0ae59bb3b0bb9c01065f0bae17563c79d56141adde23a94bd",
+      "bytes": 1071
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/agent_service/resources/animation-method-v5/manifest.json",
+      "sha256": "3e17c8b9766568021b9fbca2ace6cc31f588c966266e169bf229cdbafb69cce0",
+      "bytes": 543
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/agent_service/resources/animation-method-v5/method-procedure/SKILL.md",
+      "sha256": "a2243e18804d009df71c922b258972ee3a9ed04a1b0ff34c0436fa6b7f1a2539",
+      "bytes": 5149
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/agent_service/resources/picture-learning-v1/CONTRACT.md",
+      "sha256": "0d5c72ee11d50500e2aa673916164a74f285a0311375e0c239a3abdf329ab770",
+      "bytes": 3883
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/agent_service/resources/picture-learning-v1/learning-procedure/SKILL.md",
+      "sha256": "1a975692633ad38ce3229183318306f2875e96f5ded377f7088c903d05063eb3",
+      "bytes": 2969
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/agent_service/resources/picture-learning-v1/LICENSE",
+      "sha256": "1042dbed98ec6e1309c661e005e92ecdb110dcb0f361c075948f5d5b55a62525",
+      "bytes": 1084
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/agent_service/resources/picture-learning-v1/manifest.json",
+      "sha256": "f99ab90f2863220a59a6d760bb5a422717830d46774d76df45ef2ccd1a8ecde6",
+      "bytes": 443
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/agent_service/resources/reference-learning-v1/CONTRACT.md",
+      "sha256": "60f5704e20114c9f09fdbbf6f0727f28305110e224a72dc736cc8716ca0426f4",
+      "bytes": 5580
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/agent_service/resources/reference-learning-v1/learning-procedure/SKILL.md",
+      "sha256": "f997666d4428c7ad0ccf22775a98d53aea007dd8296eeafc59176a3fe6ad30b7",
+      "bytes": 3223
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/agent_service/resources/reference-learning-v1/LICENSE",
+      "sha256": "1042dbed98ec6e1309c661e005e92ecdb110dcb0f361c075948f5d5b55a62525",
+      "bytes": 1084
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/agent_service/resources/reference-learning-v1/manifest.json",
+      "sha256": "4bfbd0f9bb20c8a055417287c67e6be14fc05089fba28d8618dad16d40eb119e",
+      "bytes": 445
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/video_workbench/animation_lab_candidates.py",
+      "sha256": "33fd4bbbc5c4320614b86a0d9ecfe4301a636aa3c6b6e3cb32ece7173ec0d611",
+      "bytes": 9012
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/video_workbench/animation_lab_evaluate.py",
+      "sha256": "7675c581cbb11cc523da72580f0d2acbb2bb70231cfb80191d55574d97878433",
+      "bytes": 22061
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/video_workbench/animation_lab_model.py",
+      "sha256": "b0ac2eda37e349d4eb53b93272319a0ebe73db96e839252500a5254bfb82dbcf",
+      "bytes": 8002
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/video_workbench/animation_lab_review.py",
+      "sha256": "db6001149d31b8c2a6de24dd4f4f50917c20e3f9235eb3f3349cf876103400e3",
+      "bytes": 26287
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/video_workbench/animation_method_service.py",
+      "sha256": "b2f2f6283aa7154191b1ca876a1af97e43a325cdace2605d531c98a6615187fa",
+      "bytes": 180949
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/video_workbench/animation_quality_policy.py",
+      "sha256": "21ab049b4176fff2f275f24af43d2b380350a4b51a9c91977886c3b972dd7520",
+      "bytes": 5086
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/video_workbench/picture_learning_service.py",
+      "sha256": "26e1f86ceb50ac8947c5dd876cc95ec422dcfb4af31e43b1b231d5bfdcaf42ea",
+      "bytes": 83915
+    },
+    {
+      "path": "baselines/lab/source-84c2f000/video_workbench/video_learning_analysis.py",
+      "sha256": "ed2b3638404f5ecd9f89385f3c2b1e0e53f9c3935a9b72fd5a805b56fd7da8e3",
+      "bytes": 22161
+    },
+    {
+      "path": "baselines/production/animation-review-v4/CONTRACT.md",
+      "sha256": "c741a367f9014bd9eb2397f6ed0e9cdeea72c448429a0edbaec6e700e85c337f",
+      "bytes": 2684
+    },
+    {
+      "path": "baselines/production/animation-review-v4/LICENSE",
+      "sha256": "8f3c860eea351cc5880823c9a4ec8248228998fe4ced31480cfa4697b0888c34",
+      "bytes": 1076
+    },
+    {
+      "path": "baselines/production/animation-review-v4/manifest.json",
+      "sha256": "bcef4965e4b8a564ee6905ad598d71fd4510abbf25cdca06d63c6544476db8f8",
+      "bytes": 440
+    },
+    {
+      "path": "baselines/production/animation-review-v4/review-procedure/SKILL.md",
+      "sha256": "11c0406cf14eb7ee443d87d0f0e16ef5abd1232f89afee042e81b62e843dd274",
+      "bytes": 3272
+    },
+    {
+      "path": "baselines/production/audio-and-synchronization-scope.json",
+      "sha256": "3a9ce83e2bc24cdc340a63e922334b0d5920455ab34549e7263e5c7c6e4c1e41",
+      "bytes": 3197
+    },
+    {
+      "path": "baselines/production/build-prompt-reference.json",
+      "sha256": "43f3257c344a967e7e3307a93809e8682bf1d2446ac6e26910ea53b0944ca816",
+      "bytes": 625
+    },
+    {
+      "path": "baselines/production/build-prompt-reference.txt",
+      "sha256": "b132173af7f131b0069f99c28c5b6d63cc15e23404d630e487ff2960dcd1fa15",
+      "bytes": 6742
+    }
+  ],
+  "production_behavior_changed": false
+}
