@@ -10,7 +10,7 @@
   ],
   "original_bundle_revision": "picture-learning-v1",
   "original_consumer": "PictureLearningService._agent -> PictureReviewGateway -> VideoPictureLearningProfile(review=True).build_prompt",
-  "content_scope": "Selected original review guidance. Complete original mixed procedures, contracts and Python prompt/decision sources are audit baselines, not replacement specifications.",
+  "content_scope": "Original review excerpts and a separately identified user-approved criterion for evidenced creative adaptations.",
   "excluded_from_guidance": [
     "tool permissions and execution authority",
     "capture/decoder/selection plans and sampling budgets",
@@ -179,14 +179,20 @@
   ],
   "guidance": {
     "path": "references/guidance.md",
-    "sha256": "78d9bc3d765e11dbad3288bf87191cfb29c7bd3ab9392064c1c4277cbb6be4b7",
-    "bytes": 556,
+    "sha256": "30a8e7e531b1ed87e09973e447ce2402f2a0ffebe35651b2f877679b575fad8f",
+    "bytes": 1313,
     "separator_utf8": "\n\n",
-    "trailing_utf8": "\n"
+    "trailing_utf8": "\n",
+    "authored_addition": {
+      "start_byte": 556,
+      "sha256": "2669644950be73eaf281febbda61805ab9513e480a9a665fd93d9c401b9b12a7",
+      "bytes": 757,
+      "origin": "User-approved learning criterion, 2026-12-02"
+    }
   },
   "entrypoint": {
     "path": "SKILL.md",
-    "sha256": "647a33da6850030411fbd7a12f9bc3237d4be62fed5cbe20c68c6d3e75252a4a"
+    "sha256": "ebd5b3f4e19812a54c99165ccadb86b5f2b57d3f9148a2161df878082e043c7d"
   },
   "baseline_use": "Read-only provenance and baseline comparison. Do not load mixed authoring contracts as new evaluator guidance.",
   "verification": {

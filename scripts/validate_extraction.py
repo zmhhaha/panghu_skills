@@ -81,8 +81,16 @@ def verify(package, index, source=None):
             pieces.append(piece);count+=1
         guidance=meta['guidance']
         output=checked(package,guidance['path'],guidance['sha256'],guidance['bytes'])
-        require(output==guidance['separator_utf8'].encode().join(pieces)+guidance['trailing_utf8'].encode(),
-                'guidance differs from original excerpts')
+        extracted = guidance['separator_utf8'].encode().join(pieces) + guidance['trailing_utf8'].encode()
+        addition = guidance.get('authored_addition')
+        if addition is None:
+            require(output == extracted, 'guidance differs from original excerpts')
+        else:
+            require(addition['start_byte'] == len(extracted) and output.startswith(extracted),
+                    'authored guidance shifted the original excerpts')
+            suffix = output[len(extracted):]
+            require(len(suffix) == addition['bytes'] and sha(suffix) == addition['sha256'] and addition['origin'],
+                    'authored guidance provenance mismatch')
         checked(package,meta['entrypoint']['path'],meta['entrypoint']['sha256'])
     elif meta['schema']=='panghu.skills.extraction-provenance.v1':
         require(not meta['published'] and not meta['admitted'] and not meta['evaluation_standard_changed'],

@@ -1,6 +1,6 @@
 {
   "schema": "panghu.skills.catalog.v1",
-  "content_stage": "original_evaluation_content_extraction",
+  "content_stage": "original_evaluation_extraction_with_authored_learning_criterion",
   "source_repository": "https://github.com/zmhhaha/panghu_agent",
   "source_commit": "84c2f00018b0fea00fba42cc627efee20f082208",
   "runtime_connected": false,
@@ -16,18 +16,18 @@
       "files": [
         {
           "path": "skills/evaluation/picture-learning-review/provenance.json",
-          "sha256": "8e69e0a7cd4f782f9b1b8bdb3c19fd82d84433b3ec6bc6ce3e7e7d9fa539f82b",
-          "bytes": 10465
+          "sha256": "24a7a9900d736e60b6df43fdf3eb809266304e71ebd9f3a9e898c499cc76e051",
+          "bytes": 10636
         },
         {
           "path": "skills/evaluation/picture-learning-review/references/guidance.md",
-          "sha256": "78d9bc3d765e11dbad3288bf87191cfb29c7bd3ab9392064c1c4277cbb6be4b7",
-          "bytes": 556
+          "sha256": "30a8e7e531b1ed87e09973e447ce2402f2a0ffebe35651b2f877679b575fad8f",
+          "bytes": 1313
         },
         {
           "path": "skills/evaluation/picture-learning-review/SKILL.md",
-          "sha256": "647a33da6850030411fbd7a12f9bc3237d4be62fed5cbe20c68c6d3e75252a4a",
-          "bytes": 585
+          "sha256": "ebd5b3f4e19812a54c99165ccadb86b5f2b57d3f9148a2161df878082e043c7d",
+          "bytes": 607
         }
       ]
     },
@@ -42,18 +42,18 @@
       "files": [
         {
           "path": "skills/evaluation/video-learning-review/provenance.json",
-          "sha256": "b3529e042beb97c1a81aca21fa3292137440fa48bb26c261ec7f724472a83d9f",
-          "bytes": 8945
+          "sha256": "caa97c454e43ae0660f348a2cd6918822eb7e25f87d9f7ede90611d091b15fba",
+          "bytes": 9116
         },
         {
           "path": "skills/evaluation/video-learning-review/references/guidance.md",
-          "sha256": "c90ddfd2b998783e9577fe5ffc352bcf73757bbdeb6445884d61e9bad12e5f6e",
-          "bytes": 617
+          "sha256": "179c4a13bf0dc432fd8155f667b226774593dbdb4a217b0f056a24c189509b1c",
+          "bytes": 1374
         },
         {
           "path": "skills/evaluation/video-learning-review/SKILL.md",
-          "sha256": "403957338bdc30a8f60ded5b810ef11e466357476134aff659f30d2ee3dc506e",
-          "bytes": 585
+          "sha256": "3f6a145e6a1d5515e454aa3b87f6ef087a093d99b756b04fc42107336ed499ea",
+          "bytes": 607
         }
       ]
     },
