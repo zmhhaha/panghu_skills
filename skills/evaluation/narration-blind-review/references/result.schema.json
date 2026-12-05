@@ -135,6 +135,24 @@
     {
       "if": {
         "properties": {
+          "skill_version": {
+            "const": "0.1.0"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "rounds": {
+            "items": {
+              "$ref": "#/$defs/receipted_round"
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
           "mode": {
             "const": "calibrated_audio"
           }
@@ -155,6 +173,10 @@
     }
   ],
   "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
     "measurement": {
       "type": "object",
       "additionalProperties": false,
@@ -213,8 +235,7 @@
           ]
         },
         "sha256": {
-          "type": "string",
-          "pattern": "^[a-f0-9]{64}$"
+          "$ref": "#/$defs/sha256"
         },
         "seconds": {
           "type": "number",
@@ -330,6 +351,25 @@
             2
           ]
         },
+        "session_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Evaluator session unique to this round."
+        },
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Main pair-scoring request ID. Distinct from every other request ID in the review."
+        },
+        "input_audio_sha256": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/sha256"
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "description": "SHA-256 of the audio delivered to the main scoring request, in the same order as audio_receipts."
+        },
         "audio_receipts": {
           "type": "array",
           "items": {
@@ -343,6 +383,28 @@
             "string",
             "null"
           ]
+        },
+        "first_answer_receipt": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "required": [
+            "request_id",
+            "input_audio_sha256"
+          ],
+          "properties": {
+            "request_id": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Separate request ID in the enclosing round's session. This request precedes pair scoring."
+            },
+            "input_audio_sha256": {
+              "$ref": "#/$defs/sha256",
+              "description": "SHA-256 of the first delivered clip, the sole audio input to the comprehension request."
+            }
+          }
         },
         "scores": {
           "type": "object",
@@ -377,6 +439,40 @@
         "reason": {
           "type": "string",
           "minLength": 1
+        }
+      }
+    },
+    "receipted_round": {
+      "required": [
+        "session_id",
+        "request_id",
+        "input_audio_sha256"
+      ],
+      "if": {
+        "properties": {
+          "first_answer": {
+            "type": "string"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "first_answer_receipt"
+        ],
+        "properties": {
+          "first_answer": {
+            "minLength": 1
+          },
+          "first_answer_receipt": {
+            "type": "object"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "first_answer_receipt": {
+            "type": "null"
+          }
         }
       }
     }

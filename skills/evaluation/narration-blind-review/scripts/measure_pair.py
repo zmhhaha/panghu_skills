@@ -9,7 +9,7 @@ import re
 import subprocess
 
 
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 QUIET_FILTER = "silencedetect=noise=-45dB:d=0.08"
 LOUDNESS_FILTER = "loudnorm=print_format=json"
 CLIPS = ("clip-1.wav", "clip-2.wav")
@@ -37,7 +37,7 @@ def measure(wav, candidate, record):
         raise ValueError(f"FFmpeg did not return its loudness measurements: {wav}")
     loudness = json.loads(loudness_match.group())
     rows = [
-        ("duration", record["duration_seconds"], "s", "PCM sample count", "full clip"),
+        ("duration", round(record["duration_seconds"], 3), "s", "PCM sample count", "full clip"),
         ("integrated_loudness", finite_number(loudness["input_i"]), "LUFS", "FFmpeg loudnorm", "full clip"),
         ("true_peak", finite_number(loudness["input_tp"]), "dBTP", "FFmpeg loudnorm", "full clip"),
     ]
