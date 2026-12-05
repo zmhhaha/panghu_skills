@@ -1,6 +1,6 @@
 {
   "schema": "panghu.skills.catalog.v1",
-  "content_stage": "original_evaluation_extraction_with_authored_learning_criterion",
+  "content_stage": "original_evaluation_extraction_with_authored_criteria",
   "source_repository": "https://github.com/zmhhaha/panghu_agent",
   "source_commit": "84c2f00018b0fea00fba42cc627efee20f082208",
   "runtime_connected": false,
@@ -132,6 +132,33 @@
           "path": "skills/evaluation/production-review/SKILL.md",
           "sha256": "12403bd5563a62141754b052a18422b87e929e8a9655f415cd3e2826ad82d062",
           "bytes": 324
+        }
+      ]
+    },
+    {
+      "id": "joint-plan-editorial-review",
+      "purpose": "evaluation",
+      "domain": "visual-media",
+      "business_group": "formal-production",
+      "path": "skills/evaluation/joint-plan-editorial-review",
+      "content_origin": "authored",
+      "version": "1.0.0",
+      "runtime_connected": false,
+      "files": [
+        {
+          "path": "skills/evaluation/joint-plan-editorial-review/provenance.json",
+          "sha256": "443de03706ef4bf7cb3ce5fcd88fa16dc9698cdda4454b4c8764e40d2ee8397f",
+          "bytes": 561
+        },
+        {
+          "path": "skills/evaluation/joint-plan-editorial-review/SKILL.md",
+          "sha256": "bce75b99075962482cf9eb91ce735da538a58e29e414bed9e6013b0011ef4cc8",
+          "bytes": 4374
+        },
+        {
+          "path": "skills/evaluation/joint-plan-editorial-review/references/guidance.md",
+          "sha256": "824e187c5b8c8ec62894c6f80acd22b04cb40f12ebb8b14f20e2f9a88e3107b3",
+          "bytes": 866
         }
       ]
     }
