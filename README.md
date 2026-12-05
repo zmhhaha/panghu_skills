@@ -13,13 +13,14 @@
 | 动画实验室 / 效果库 | [效果评价](skills/evaluation/effect-review/SKILL.md) | 依照原有标准比较效果样例与已有基线 |
 | 动画实验室 / 能力样例 | [能力样例评价](skills/evaluation/capability-review/SKILL.md) | 已有 A/B 盲比较；技术验证和创作 pilot 不冒充审美评价 |
 | 正式制作 | [正式视频评价](skills/evaluation/production-review/SKILL.md) | 原有样帧和时序评价；原音频技术检查继续由框架负责 |
+| 正式制作 | [联合策划评审](skills/evaluation/joint-plan-editorial-review/SKILL.md) | 方案采纳前独立评审剧本和分镜，定位旁白、镜头与衔接问题并给出修改方向 |
 | 声音学习 / 正式制作 | [旁白盲听评价](skills/evaluation/narration-blind-review/SKILL.md) | 双顺序匿名音频比较、原生音频听评、客观测量与真人校准 |
 
 正式视频原有视觉评价继续提供画面和时序结果。旁白盲听 Skill 提供匿名音频准备脚本、听评规则和结果结构。有原生音频输入的评审模型可按协议评分。只有测量或转写时输出客观结果。
 
 ## 内容与运行状态
 
-原有评价 Skill 的 `references/guidance.md` 记录原实现的提取内容和已标注的新增标准。`baselines/` 保存来源供追溯。旁白盲听是单独维护的新 Skill，版本、文件摘要和接入状态记录在 `catalog.json` 及其 `provenance.json`。
+原有评价 Skill 的 `references/guidance.md` 记录原实现的提取内容和已标注的新增标准。`baselines/` 保存来源供追溯。旁白盲听和联合策划评审分别维护，版本、文件摘要和接入状态记录在 `catalog.json` 及其 `provenance.json`。
 
 采样、送模证据、任务、预算、工具权限、结果格式与引用校验、采用和业务门禁继续由服务框架执行。效果源代码、PNG/MP4、原始参考与学习记录继续留在原效果/证据库中，不作为评价 Skill 正文搬运。
 

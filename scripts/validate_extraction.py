@@ -1,4 +1,4 @@
-"""Verify retained sources and exact excerpts; never load a runtime or a model."""
+"""Verify retained sources, exact excerpts, and authored Skill files."""
 from __future__ import annotations
 
 import argparse
@@ -49,11 +49,9 @@ def verify_authored(package, index, meta):
     require(meta['schema'] == 'panghu.skills.authored-provenance.v1', 'unexpected authored provenance schema')
     require(meta['skill_id'] == index['id'], 'authored Skill identifier mismatch')
     require(meta['version'] == index['version'], 'authored Skill version mismatch')
-    require(meta['runtime_connected'] is False and index['runtime_connected'] is False,
-            'unverified runtime state')
-    references(package)
-    frontmatter = file(package, 'SKILL.md').decode('utf8').split('---', 2)[1]
-    require(f'\n  version: "{meta["version"]}"\n' in frontmatter, 'entrypoint version mismatch')
+    front = file(package, 'SKILL.md').decode('utf8').split('---', 2)[1]
+    require(f'\n  version: "{meta["version"]}"\n' in front, 'entrypoint version mismatch')
+    require(meta['runtime_connected'] is False and index['runtime_connected'] is False, 'unverified runtime state')
     output_paths = {row['path'] for row in meta['outputs']}
     require(len(output_paths) == len(meta['outputs']) and 'SKILL.md' in output_paths
             and 'provenance.json' not in output_paths, 'invalid authored Skill outputs')
@@ -61,18 +59,12 @@ def verify_authored(package, index, meta):
     require({row['path'] for row in index['files']} == expected, 'authored Skill catalog files mismatch')
     for row in meta['outputs']:
         checked(package, row['path'], row['sha256'], row['bytes'])
-    for row in index['files']:
-        checked(ROOT, row['path'], row['sha256'], row['bytes'])
     return dict(id=package.name, version=meta['version'], content_origin='authored', runtime_connected=False)
 
 
-def verify(package, index, source=None):
-    meta=document(package,'provenance.json')
-    if index.get('content_origin') == 'authored':
-        return verify_authored(package, index, meta)
-    commit=index['source_commit']
+def verify_extraction(package, index, meta, source):
+    commit = index['source_commit']
     require(meta['source_commit']==commit and meta['runtime_connected'] is False,'unverified runtime state')
-    references(package)
     count=0
     if meta['schema']=='panghu.evaluation-skill-provenance.v1':
         sources={row['source_path']:row for row in meta['sources']}
@@ -142,14 +134,24 @@ def verify(package, index, source=None):
             require(sha(git_bytes(source,commit,meta['source_profile_path']))==meta['source_profile_git_sha256'],
                     'profile Git identity changed')
     else:raise ValueError('unknown provenance schema')
-    for row in index['files']:checked(ROOT,row['path'],row['sha256'],row['bytes'])
     return dict(id=package.name,original_excerpts=count,runtime_connected=False)
+
+
+def verify(package, index, source=None):
+    meta = document(package, 'provenance.json')
+    references(package)
+    for row in index['files']:
+        checked(ROOT, row['path'], row['sha256'], row['bytes'])
+    if index.get('content_origin') == 'authored':
+        return verify_authored(package, index, meta)
+    return verify_extraction(package, index, meta, source)
+
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source-repo',type=Path,help='verify originals against the recorded Git commit')
     args=parser.parse_args();catalog=document(ROOT,'catalog.json')
-    require(catalog['runtime_connected'] is False, 'unexpected catalog state')
+    require(catalog['runtime_connected'] is False,'unexpected catalog state')
     skill_ids = [index['id'] for index in catalog['skills']]
     require(len(skill_ids) == len(set(skill_ids)), 'duplicate catalog Skill')
     require(sum('source_commit' in index for index in catalog['skills']) == 5, 'unexpected extraction count')
