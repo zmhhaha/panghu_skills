@@ -142,23 +142,23 @@
       "business_group": "formal-production",
       "path": "skills/evaluation/joint-plan-editorial-review",
       "content_origin": "authored",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "runtime_connected": false,
       "files": [
         {
           "path": "skills/evaluation/joint-plan-editorial-review/provenance.json",
-          "sha256": "443de03706ef4bf7cb3ce5fcd88fa16dc9698cdda4454b4c8764e40d2ee8397f",
-          "bytes": 561
+          "sha256": "2cea6173c7a78ee777ba6fe0c9387d760020b014864ce1cacf600c416375e51c",
+          "bytes": 562
         },
         {
           "path": "skills/evaluation/joint-plan-editorial-review/SKILL.md",
-          "sha256": "bce75b99075962482cf9eb91ce735da538a58e29e414bed9e6013b0011ef4cc8",
-          "bytes": 4374
+          "sha256": "315efa2107381bc279d4601152dc563315d7fc66392fc7ded19559c25fcdb9cf",
+          "bytes": 4792
         },
         {
           "path": "skills/evaluation/joint-plan-editorial-review/references/guidance.md",
-          "sha256": "824e187c5b8c8ec62894c6f80acd22b04cb40f12ebb8b14f20e2f9a88e3107b3",
-          "bytes": 866
+          "sha256": "7f65979586ea7d9e557519fc0f013e4a4b8b203f63e7f7b221bceb58bf988b28",
+          "bytes": 1258
         }
       ]
     }

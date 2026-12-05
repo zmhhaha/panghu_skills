@@ -1,19 +1,19 @@
 {
   "schema": "panghu.skills.authored-provenance.v1",
   "skill_id": "joint-plan-editorial-review",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "authored_scope": "Review formal video narration and storyboards before plan adoption.",
   "runtime_connected": false,
   "outputs": [
     {
       "path": "SKILL.md",
-      "sha256": "bce75b99075962482cf9eb91ce735da538a58e29e414bed9e6013b0011ef4cc8",
-      "bytes": 4374
+      "sha256": "315efa2107381bc279d4601152dc563315d7fc66392fc7ded19559c25fcdb9cf",
+      "bytes": 4792
     },
     {
       "path": "references/guidance.md",
-      "sha256": "824e187c5b8c8ec62894c6f80acd22b04cb40f12ebb8b14f20e2f9a88e3107b3",
-      "bytes": 866
+      "sha256": "7f65979586ea7d9e557519fc0f013e4a4b8b203f63e7f7b221bceb58bf988b28",
+      "bytes": 1258
     }
   ]
 }

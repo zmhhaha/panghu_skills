@@ -2,7 +2,7 @@
 name: joint-plan-editorial-review
 description: Independently review a formal video's draft narration and storyboard before plan adoption. Identify audience-facing problems in the script, pacing, visual storytelling, continuity, and adaptation of reference techniques.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Joint Plan Editorial Review
@@ -14,6 +14,7 @@ Consult [the decision examples](references/guidance.md) when a repeated beat or 
 
 - **`script_clarity`**. Check that the audience receives the information needed to follow the story or explanation, in time to make sense of it. Flag an unsupported assertion or a causal leap when it affects the intended takeaway. Use the brief to gauge what the audience can already infer.
 - **`pacing`**. Weigh each beat's duration against what it adds, including atmosphere, suspense, payoff, and time to read the picture. Flag an extended explanation of a familiar step when a short result would preserve the takeaway. Keep the worked step when it teaches an intended skill or resolves a plausible misconception.
+  Before accepting a worked procedure or result-conversion beat, collapse it mentally to one spoken sentence and one visual cue. If the audience retains the same takeaway, name the planned time that could be saved and what to preserve. Treat a substantial allocation to a secondary procedure as blocking when it delays the central explanation or payoff. A clean visual handoff can be preserved in the shorter version.
 - **`visual_storytelling`**. Check that the picture, narration, and captions reinforce the purpose of each beat. Look for a readable subject, an available visual cue at the moment it matters, and enough time to perceive it. Flag competing cues or redundant screen action when they impede the expected reading.
 - **`continuity`**. Follow the action, attention, references, and cause and effect across cuts. When a sequence returns to an established place or subject, check that the draft preserves a recognizable anchor or motivates the change. Cite both shot identifiers when the issue lies at a cut.
 - **`technique_fit`**. When the draft adopts a reference technique, check that its preserved relationship serves this beat at the proposed scale and duration. Cite the planned application when a technique adds steps or introduces a reading the brief does not call for.
