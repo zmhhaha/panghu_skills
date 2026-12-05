@@ -9,7 +9,7 @@ import re
 import subprocess
 
 
-VERSION = "0.1.1"
+VERSION = "0.1.2"
 QUIET_FILTER = "silencedetect=noise=-45dB:d=0.08"
 LOUDNESS_FILTER = "loudnorm=print_format=json"
 CLIPS = ("clip-1.wav", "clip-2.wav")

@@ -12,7 +12,7 @@ For three-way tests, select the prespecified pairs independently. In the sentenc
 
 Choose an approved model endpoint with native audio input. Record model ID and version, input modality, inference settings, prompt and rubric versions, encoding, sample rate, channels, delivered duration, and attachment order. Freeze source, prepared, and delivered audio digests separately when the route transcodes. Keep round session and request IDs with their input digest and record a digest of the private unblinding map. A path, waveform, transcript, model self-report, or playback in a separate UI cannot establish audio delivery to the evaluator. If an endpoint did not deliver the complete pair as audio, use `objective_only`; report measurements with their method and scope. Leave subjective ratings, heard claims, and preference unset.
 
-Use fresh, fixed controls to qualify each audio route, such as an identical pair and a known edited pause, pronunciation error, or splice. Include a narrowband defect control when scoring that defect. Keep control labels private. A receipt-backed audio route without a passed calibration may produce exploratory scores only.
+Apply the [qualification controls](model-qualification.md) before calibration. The paired control compares identical PCM and verifies the expected result for a known matched-duration difference in both orders. A single-WAV lane uses independent duplicate, positive and sham invocations.
 
 ### Objective measurements
 

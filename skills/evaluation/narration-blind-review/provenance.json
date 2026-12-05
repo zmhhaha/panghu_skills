@@ -1,24 +1,29 @@
 {
   "schema": "panghu.skills.authored-provenance.v1",
   "skill_id": "narration-blind-review",
-  "version": "0.1.1",
-  "authored_scope": "Run blinded narration comparisons and objective-only audio measurements.",
+  "version": "0.1.2",
+  "authored_scope": "Qualify narration audio evaluator routes, review short events, run blinded pair comparisons and objective WAV measurements.",
   "runtime_connected": false,
   "outputs": [
     {
       "path": "SKILL.md",
-      "sha256": "fee088172766fd298bf022cdf83b10687c5e4ac460bf0285cde3af85f4cf9d0c",
-      "bytes": 1721
+      "sha256": "8888ebe9526e3ad833b83d35be0af05537bbcd408111b5433035d9aa4f104332",
+      "bytes": 1845
     },
     {
       "path": "references/calibration.md",
-      "sha256": "53378a161726d232181e75764da90b227ead68e8f6d92d50756b929567d25f31",
-      "bytes": 4330
+      "sha256": "1e87e42ada0490a1967fed992e4e71c153fcf088f7f4c722fe17c96d13761a13",
+      "bytes": 4514
+    },
+    {
+      "path": "references/model-qualification.md",
+      "sha256": "0bbf8c33ead97ae86555f8ab25ae92c94fd8a7a2776c4530cc57f36032cad27e",
+      "bytes": 4219
     },
     {
       "path": "references/protocol.md",
-      "sha256": "d535c28b1e5ef223f303379f83fa425f5f38280e2663f99fafeebf51b99fbf13",
-      "bytes": 7190
+      "sha256": "7c5dc64607e0e57f47bdcc9ab66fa60a15d746e24f4e808f4d822e87ff030504",
+      "bytes": 7152
     },
     {
       "path": "references/result.schema.json",
@@ -27,7 +32,7 @@
     },
     {
       "path": "scripts/measure_pair.py",
-      "sha256": "9f7896085a3b77216532fc51c239415f25be3586c58b161ed727cc447753b76f",
+      "sha256": "5b627aeec53672a274a7e4c72987d0e661d5527ad6cec2ca67fa872348dde3ba",
       "bytes": 3433
     },
     {

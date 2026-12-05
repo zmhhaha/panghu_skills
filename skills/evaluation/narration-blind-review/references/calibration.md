@@ -1,6 +1,6 @@
 # Narration listening calibration v1
 
-Use these pilot thresholds per dimension. Freeze the protocol, cohort, denominators, timestamp tolerance, human rubric, lane versions, and analysis plan before opening the held-out labels. Develop prompts on a separate set. A change after opening the labels requires a new held-out set.
+Apply the [qualification controls](model-qualification.md) before using these pilot thresholds per dimension. Pair-based metrics apply to the paired task. For independent single-WAV events, use coverage and per-defect errors. Freeze the protocol, cohort, denominators, timestamp tolerance, human rubric, lane versions, and analysis plan before opening the held-out labels. Develop prompts on a separate set. A change after opening the labels requires a new held-out set.
 
 ## Cohorts and reference labels
 
