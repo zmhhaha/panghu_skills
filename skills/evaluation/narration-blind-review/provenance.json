@@ -1,0 +1,34 @@
+{
+  "schema": "panghu.skills.authored-provenance.v1",
+  "skill_id": "narration-blind-review",
+  "version": "0.1.0",
+  "authored_scope": "Run blinded narration comparisons and objective-only audio measurements.",
+  "runtime_connected": false,
+  "outputs": [
+    {
+      "path": "SKILL.md",
+      "sha256": "7e2ba1fd23b90e6e736475614a9225ecef933387bd7a003e5e61ab1913de36ab",
+      "bytes": 1568
+    },
+    {
+      "path": "references/protocol.md",
+      "sha256": "83fd31a4c0df96a78f26efcfd2eec744bfceb6a8d698d2010b50de30c42a30ee",
+      "bytes": 6369
+    },
+    {
+      "path": "references/result.schema.json",
+      "sha256": "dd791b9f7382180a4fe8b34c54fd7d00d4fa68fd6c3dd47ad04238a1f048d49a",
+      "bytes": 7396
+    },
+    {
+      "path": "scripts/measure_pair.py",
+      "sha256": "63ed02f92ff3883b7d67145686b8d62730d8b21a6b370d27b1f6ad532790820e",
+      "bytes": 3423
+    },
+    {
+      "path": "scripts/prepare_pair.py",
+      "sha256": "0d2d5438f14584953a27af3a8a9e8ba6d3003127e727c9ae17e69fa838078241",
+      "bytes": 4749
+    }
+  ]
+}

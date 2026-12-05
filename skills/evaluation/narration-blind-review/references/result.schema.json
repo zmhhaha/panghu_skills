@@ -1,0 +1,384 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Narration blind review result",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "case_id",
+    "skill_version",
+    "mode",
+    "reason",
+    "evaluator",
+    "objective",
+    "rounds",
+    "verdict"
+  ],
+  "properties": {
+    "schema": {
+      "const": "panghu.narration-blind-review.result.v1"
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "skill_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mode": {
+      "enum": [
+        "objective_only",
+        "exploratory_audio",
+        "calibrated_audio"
+      ]
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evaluator": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "model",
+            "version",
+            "route",
+            "calibration_id"
+          ],
+          "properties": {
+            "model": {
+              "type": "string",
+              "minLength": 1
+            },
+            "version": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "route": {
+              "type": "string",
+              "minLength": 1
+            },
+            "calibration_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "objective": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/measurement"
+      }
+    },
+    "rounds": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/round"
+      },
+      "maxItems": 2
+    },
+    "verdict": {
+      "enum": [
+        "X",
+        "Y",
+        "tie",
+        "insufficient",
+        null
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "mode": {
+            "const": "objective_only"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rounds": {
+            "maxItems": 0
+          },
+          "verdict": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "evaluator": {
+            "type": "object"
+          },
+          "rounds": {
+            "minItems": 2
+          },
+          "verdict": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "mode": {
+            "const": "calibrated_audio"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evaluator": {
+            "properties": {
+              "calibration_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "measurement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "candidate",
+        "metric",
+        "value",
+        "unit",
+        "method",
+        "scope"
+      ],
+      "properties": {
+        "candidate": {
+          "enum": [
+            "X",
+            "Y"
+          ]
+        },
+        "metric": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "method": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "receipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label",
+        "sha256",
+        "seconds"
+      ],
+      "properties": {
+        "label": {
+          "enum": [
+            "clip-1",
+            "clip-2"
+          ]
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "seconds": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "scores": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "naturalness",
+        "intelligibility",
+        "phrase_timing"
+      ],
+      "properties": {
+        "naturalness": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 5
+        },
+        "intelligibility": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 5
+        },
+        "phrase_timing": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 5
+        }
+      }
+    },
+    "observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label",
+        "kind",
+        "start_seconds",
+        "end_seconds",
+        "detail",
+        "certainty"
+      ],
+      "properties": {
+        "label": {
+          "enum": [
+            "clip-1",
+            "clip-2"
+          ]
+        },
+        "kind": {
+          "enum": [
+            "word_ending",
+            "splice",
+            "high_frequency_artifact",
+            "pronunciation",
+            "phrase_timing",
+            "other"
+          ]
+        },
+        "start_seconds": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "end_seconds": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "detail": {
+          "type": "string",
+          "minLength": 1
+        },
+        "certainty": {
+          "enum": [
+            "clear",
+            "uncertain"
+          ]
+        }
+      }
+    },
+    "round": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "round",
+        "audio_receipts",
+        "first_answer",
+        "scores",
+        "observations",
+        "preference",
+        "reason"
+      ],
+      "properties": {
+        "round": {
+          "enum": [
+            1,
+            2
+          ]
+        },
+        "audio_receipts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/receipt"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "first_answer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scores": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "clip-1",
+            "clip-2"
+          ],
+          "properties": {
+            "clip-1": {
+              "$ref": "#/$defs/scores"
+            },
+            "clip-2": {
+              "$ref": "#/$defs/scores"
+            }
+          }
+        },
+        "observations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/observation"
+          }
+        },
+        "preference": {
+          "enum": [
+            "clip-1",
+            "clip-2",
+            "tie",
+            "insufficient"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}
