@@ -45,8 +45,32 @@ def references(package):
     for target in re.findall(r'\]\(([^)]+)\)',entry):
         if not target.startswith(('http://','https://')):file(package,target)
 
+def verify_authored(package, index, meta):
+    require(meta['schema'] == 'panghu.skills.authored-provenance.v1', 'unexpected authored provenance schema')
+    require(meta['skill_id'] == index['id'], 'authored Skill identifier mismatch')
+    require(meta['version'] == index['version'], 'authored Skill version mismatch')
+    require(meta['runtime_connected'] is False and index['runtime_connected'] is False,
+            'unverified runtime state')
+    references(package)
+    frontmatter = file(package, 'SKILL.md').decode('utf8').split('---', 2)[1]
+    require(f'\n  version: "{meta["version"]}"\n' in frontmatter, 'entrypoint version mismatch')
+    output_paths = {row['path'] for row in meta['outputs']}
+    require(len(output_paths) == len(meta['outputs']) and 'SKILL.md' in output_paths
+            and 'provenance.json' not in output_paths, 'invalid authored Skill outputs')
+    expected = {f'{index["path"]}/{path}' for path in output_paths | {'provenance.json'}}
+    require({row['path'] for row in index['files']} == expected, 'authored Skill catalog files mismatch')
+    for row in meta['outputs']:
+        checked(package, row['path'], row['sha256'], row['bytes'])
+    for row in index['files']:
+        checked(ROOT, row['path'], row['sha256'], row['bytes'])
+    return dict(id=package.name, version=meta['version'], content_origin='authored', runtime_connected=False)
+
+
 def verify(package, index, source=None):
-    meta=document(package,'provenance.json');commit=index['source_commit']
+    meta=document(package,'provenance.json')
+    if index.get('content_origin') == 'authored':
+        return verify_authored(package, index, meta)
+    commit=index['source_commit']
     require(meta['source_commit']==commit and meta['runtime_connected'] is False,'unverified runtime state')
     references(package)
     count=0
@@ -125,7 +149,10 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source-repo',type=Path,help='verify originals against the recorded Git commit')
     args=parser.parse_args();catalog=document(ROOT,'catalog.json')
-    require(catalog['runtime_connected'] is False and len(catalog['skills'])==5,'unexpected catalog state')
+    require(catalog['runtime_connected'] is False, 'unexpected catalog state')
+    skill_ids = [index['id'] for index in catalog['skills']]
+    require(len(skill_ids) == len(set(skill_ids)), 'duplicate catalog Skill')
+    require(sum('source_commit' in index for index in catalog['skills']) == 5, 'unexpected extraction count')
     for row in catalog['baseline_files']:checked(ROOT,row['path'],row['sha256'],row['bytes'])
     audio=document(ROOT,'baselines/production/audio-and-synchronization-scope.json')
     require(audio['llm_audio_review_exists'] is False and audio['audio_guidance_skill_created'] is False,
@@ -140,6 +167,6 @@ def main():
         require(package.name==index['id'],'catalog Skill mismatch')
         results.append(verify(package,index,args.source_repo))
     print(json.dumps(dict(status='passed',skills=results,model_requests=0,
-        verification_scope='original_excerpts_and_files_not_runtime_delivery_or_review_quality'),sort_keys=True))
+        verification_scope='original_excerpts_and_authored_skill_files'),sort_keys=True))
 
 if __name__=='__main__':main()

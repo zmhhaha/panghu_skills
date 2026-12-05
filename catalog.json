@@ -1,6 +1,6 @@
 {
   "schema": "panghu.skills.catalog.v1",
-  "content_stage": "original_evaluation_extraction_with_authored_learning_criterion",
+  "content_stage": "original_evaluation_extraction_with_authored_criteria",
   "source_repository": "https://github.com/zmhhaha/panghu_agent",
   "source_commit": "84c2f00018b0fea00fba42cc627efee20f082208",
   "runtime_connected": false,
@@ -132,6 +132,58 @@
           "path": "skills/evaluation/production-review/SKILL.md",
           "sha256": "12403bd5563a62141754b052a18422b87e929e8a9655f415cd3e2826ad82d062",
           "bytes": 324
+        }
+      ]
+    },
+    {
+      "id": "narration-blind-review",
+      "purpose": "evaluation",
+      "domain": "spoken-audio",
+      "business_group": "formal-production",
+      "path": "skills/evaluation/narration-blind-review",
+      "content_origin": "authored",
+      "version": "0.1.2",
+      "runtime_connected": false,
+      "files": [
+        {
+          "path": "skills/evaluation/narration-blind-review/provenance.json",
+          "sha256": "3ade0a162c4d89520f8ab591b91d140f4eb8a3e665edd9378db13ef31995a3e8",
+          "bytes": 1421
+        },
+        {
+          "path": "skills/evaluation/narration-blind-review/SKILL.md",
+          "sha256": "8888ebe9526e3ad833b83d35be0af05537bbcd408111b5433035d9aa4f104332",
+          "bytes": 1845
+        },
+        {
+          "path": "skills/evaluation/narration-blind-review/references/calibration.md",
+          "sha256": "1e87e42ada0490a1967fed992e4e71c153fcf088f7f4c722fe17c96d13761a13",
+          "bytes": 4514
+        },
+        {
+          "path": "skills/evaluation/narration-blind-review/references/model-qualification.md",
+          "sha256": "0bbf8c33ead97ae86555f8ab25ae92c94fd8a7a2776c4530cc57f36032cad27e",
+          "bytes": 4219
+        },
+        {
+          "path": "skills/evaluation/narration-blind-review/references/protocol.md",
+          "sha256": "7c5dc64607e0e57f47bdcc9ab66fa60a15d746e24f4e808f4d822e87ff030504",
+          "bytes": 7152
+        },
+        {
+          "path": "skills/evaluation/narration-blind-review/references/result.schema.json",
+          "sha256": "184c70ce7ff7116a55b032e5bb4ad8db078af10a6de4cbb790a7fd3d20ab850f",
+          "bytes": 9824
+        },
+        {
+          "path": "skills/evaluation/narration-blind-review/scripts/measure_pair.py",
+          "sha256": "5b627aeec53672a274a7e4c72987d0e661d5527ad6cec2ca67fa872348dde3ba",
+          "bytes": 3433
+        },
+        {
+          "path": "skills/evaluation/narration-blind-review/scripts/prepare_pair.py",
+          "sha256": "0d2d5438f14584953a27af3a8a9e8ba6d3003127e727c9ae17e69fa838078241",
+          "bytes": 4749
         }
       ]
     }
