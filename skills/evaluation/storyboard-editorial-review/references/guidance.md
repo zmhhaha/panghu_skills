@@ -1,0 +1,9 @@
+# Stage 4 combined review criteria
+
+- **Narrative and factual relationships.** Trace the central comparison or causal chain through the approved text, ordered shots, captions and supplied sources. A true sentence can still accompany a chart that reverses the comparison. Quote the claim and its source when a conflict affects the takeaway.
+- **Pacing and attention.** Locate the cue in the supplied recording timeline, then check where the viewer needs to look when the relevant word arrives. Use the visual beat schedule for a silent project. A cue at a shot's exclusive end belongs to the next shot in the same scene. A new scene needs its own recording evidence. Identify competing actions and allow for intentional suspense and time to read.
+- **Continuity.** Track the subject, labels, location and causal direction through cuts. Check how a viewer can identify a returning subject across a changed angle. Describe the cue that is present or missing.
+- **Technique and feasibility.** Compare each material promise with the declared renderer, assets, timing and resource constraints. Check that the reference technique serves this beat at the intended duration and scale. If a simpler representation preserves the explanation, describe the relationship to retain. Cite a concrete incompatibility before declaring a plan infeasible.
+- **Scope of evidence.** Judge the plan. Reserve claims about rendered appearance, smoothness and heard delivery for actual media evidence. Point uncertainty to the most useful preview window. A successful writing review cannot settle a new contradiction introduced by a visual choice.
+
+Use `blocking` when documented evidence shows a material failure of the brief, meaning, locked timing or feasibility. Keep style alternatives and preview requests `advisory`. Merge findings with the same cause and specify the smallest revision that preserves the successful choices.

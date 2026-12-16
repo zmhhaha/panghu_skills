@@ -192,7 +192,7 @@
   },
   "entrypoint": {
     "path": "SKILL.md",
-    "sha256": "ebd5b3f4e19812a54c99165ccadb86b5f2b57d3f9148a2161df878082e043c7d"
+    "sha256": "48232194679c7332fc04dcfc9ff8e70ea9cbd127184c9c404f3265e9b3d7df71"
   },
   "baseline_use": "Read-only provenance and baseline comparison. Do not load mixed authoring contracts as new evaluator guidance.",
   "verification": {
@@ -200,5 +200,22 @@
     "excerpts_exact": true,
     "model_calls": 0,
     "production_actions": 0
-  }
+  },
+  "authored_references": [
+    {
+      "path": "references/positive-cases.md",
+      "sha256": "bba8d27b279dccecbf85e53afd792c3ba9d79ace678efae401571afbd4575ccd",
+      "bytes": 503
+    },
+    {
+      "path": "references/negative-cases.md",
+      "sha256": "1c4c601872ac63d3c9681aca6e27fa15933d7b64fcee2630914d81ad113bf697",
+      "bytes": 351
+    },
+    {
+      "path": "references/calibration.md",
+      "sha256": "280cb4bb79040b9c7fb954c664c2b7f8b79185840223c4708dbb88d7c1254b62",
+      "bytes": 336
+    }
+  ]
 }

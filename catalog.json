@@ -16,8 +16,8 @@
       "files": [
         {
           "path": "skills/evaluation/picture-learning-review/provenance.json",
-          "sha256": "24a7a9900d736e60b6df43fdf3eb809266304e71ebd9f3a9e898c499cc76e051",
-          "bytes": 10636
+          "sha256": "b8529e76c086471510c40d9526549395727d22bbbadaf41625a1fd150872647d",
+          "bytes": 11150
         },
         {
           "path": "skills/evaluation/picture-learning-review/references/guidance.md",
@@ -26,8 +26,23 @@
         },
         {
           "path": "skills/evaluation/picture-learning-review/SKILL.md",
-          "sha256": "ebd5b3f4e19812a54c99165ccadb86b5f2b57d3f9148a2161df878082e043c7d",
-          "bytes": 607
+          "sha256": "48232194679c7332fc04dcfc9ff8e70ea9cbd127184c9c404f3265e9b3d7df71",
+          "bytes": 903
+        },
+        {
+          "path": "skills/evaluation/picture-learning-review/references/positive-cases.md",
+          "sha256": "bba8d27b279dccecbf85e53afd792c3ba9d79ace678efae401571afbd4575ccd",
+          "bytes": 503
+        },
+        {
+          "path": "skills/evaluation/picture-learning-review/references/negative-cases.md",
+          "sha256": "1c4c601872ac63d3c9681aca6e27fa15933d7b64fcee2630914d81ad113bf697",
+          "bytes": 351
+        },
+        {
+          "path": "skills/evaluation/picture-learning-review/references/calibration.md",
+          "sha256": "280cb4bb79040b9c7fb954c664c2b7f8b79185840223c4708dbb88d7c1254b62",
+          "bytes": 336
         }
       ]
     },
@@ -42,8 +57,8 @@
       "files": [
         {
           "path": "skills/evaluation/video-learning-review/provenance.json",
-          "sha256": "caa97c454e43ae0660f348a2cd6918822eb7e25f87d9f7ede90611d091b15fba",
-          "bytes": 9116
+          "sha256": "c88b410c4659454d267683a143b93f5aa7dc0460953aea8d3eaf4f84bdce4667",
+          "bytes": 9630
         },
         {
           "path": "skills/evaluation/video-learning-review/references/guidance.md",
@@ -52,8 +67,23 @@
         },
         {
           "path": "skills/evaluation/video-learning-review/SKILL.md",
-          "sha256": "3f6a145e6a1d5515e454aa3b87f6ef087a093d99b756b04fc42107336ed499ea",
-          "bytes": 607
+          "sha256": "e7656973d68147d68e4aed927356626d43c17ce35ed2ee9adff18ef430db1475",
+          "bytes": 909
+        },
+        {
+          "path": "skills/evaluation/video-learning-review/references/positive-cases.md",
+          "sha256": "9efdd096b6e31fafb4a5f9d2984d187fe0b38892ae656e809dae2b1ddd90945f",
+          "bytes": 483
+        },
+        {
+          "path": "skills/evaluation/video-learning-review/references/negative-cases.md",
+          "sha256": "a982d322c838a1fb68e46df9c083cc915cc624e96d1c0296fa4d6ddc9e936d18",
+          "bytes": 373
+        },
+        {
+          "path": "skills/evaluation/video-learning-review/references/calibration.md",
+          "sha256": "f0548ac4088005e44976436316e167c44b10e19ff0fabb97c79933fb4d7f25ea",
+          "bytes": 474
         }
       ]
     },
@@ -68,8 +98,8 @@
       "files": [
         {
           "path": "skills/evaluation/effect-review/provenance.json",
-          "sha256": "3994b229afbe9a8aa5af3cfa9e8aa1381b250fcc9e91b0c6ddf0c455f4850317",
-          "bytes": 10332
+          "sha256": "0571c33ccc505c6d0c083b21149b73151eed02966c88e52cec1d535513855888",
+          "bytes": 10846
         },
         {
           "path": "skills/evaluation/effect-review/references/guidance.md",
@@ -78,8 +108,23 @@
         },
         {
           "path": "skills/evaluation/effect-review/SKILL.md",
-          "sha256": "12dfaa273c2d5048209fecde4349e4370fcdb9e7f41ff0f57d97e32791d76364",
-          "bytes": 685
+          "sha256": "5899d603a4e885ca49a7e8d8747029c770e614ff602b997aab9afa1c63867f09",
+          "bytes": 839
+        },
+        {
+          "path": "skills/evaluation/effect-review/references/positive-cases.md",
+          "sha256": "a8e5297e3ddb786d8fb06b201bedae8cbc1b81092b239dfd5711a05d4b49854b",
+          "bytes": 416
+        },
+        {
+          "path": "skills/evaluation/effect-review/references/negative-cases.md",
+          "sha256": "50bb5a6f18ae933b2aae64070e7211bc0cac10c2ad4f935c0002ef86d2ba0b73",
+          "bytes": 390
+        },
+        {
+          "path": "skills/evaluation/effect-review/references/calibration.md",
+          "sha256": "32553745c77fda3a33aedba0d353b1ffa95f6d8f835706da1792643cccb74d96",
+          "bytes": 329
         }
       ]
     },
@@ -94,8 +139,8 @@
       "files": [
         {
           "path": "skills/evaluation/capability-review/provenance.json",
-          "sha256": "b6b5dae6db3caca340b401e379977accb297e87addc75adb34646c2988f8d47a",
-          "bytes": 14596
+          "sha256": "2e32d245d285c30514555d2ccb412f628b5dfcf3ebde1f8ce9d9dc0a16ee5ffc",
+          "bytes": 15110
         },
         {
           "path": "skills/evaluation/capability-review/references/guidance.md",
@@ -104,8 +149,23 @@
         },
         {
           "path": "skills/evaluation/capability-review/SKILL.md",
-          "sha256": "00d24e6ce593f4ef5f28c40f42974fac3ed24f89f28a303b0bfc3df83602fc30",
-          "bytes": 707
+          "sha256": "4eff523b9c8ff4781d8389ec4443e6e805c6601c192c14087b50b082c1e9f342",
+          "bytes": 798
+        },
+        {
+          "path": "skills/evaluation/capability-review/references/positive-cases.md",
+          "sha256": "9c276deeacbdaf7103c487315cec019cbf5428ce641725166b347c8b83be1fe3",
+          "bytes": 431
+        },
+        {
+          "path": "skills/evaluation/capability-review/references/negative-cases.md",
+          "sha256": "7dc1a0b9340fc2f3db31d8411d3c6cb16a29f2b4e779bc560a9a472eaeccd07c",
+          "bytes": 363
+        },
+        {
+          "path": "skills/evaluation/capability-review/references/calibration.md",
+          "sha256": "4ca10e416b06b3aa2d2960aef3891b480542ba172b07cfffbd27b1860674f581",
+          "bytes": 336
         }
       ]
     },
@@ -120,8 +180,8 @@
       "files": [
         {
           "path": "skills/evaluation/production-review/provenance.json",
-          "sha256": "94e870b0b60ea2aaf2b29d628a04c0a5a13e98a6681aead2e5b1202959c5c043",
-          "bytes": 6851
+          "sha256": "0bff653b8a407c77de8e84738cdaf4ef6634e8d15c57698cacef8b750a51fc15",
+          "bytes": 7334
         },
         {
           "path": "skills/evaluation/production-review/references/guidance.md",
@@ -130,8 +190,23 @@
         },
         {
           "path": "skills/evaluation/production-review/SKILL.md",
-          "sha256": "12403bd5563a62141754b052a18422b87e929e8a9655f415cd3e2826ad82d062",
-          "bytes": 324
+          "sha256": "52679839d0820e1655120b89e9841281adff2a056a49038564600ee197f48436",
+          "bytes": 710
+        },
+        {
+          "path": "skills/evaluation/production-review/references/positive-cases.md",
+          "sha256": "2c5f2e331b0b012687f5579b1065733639e1c0be3e76d586f12f01f64f820994",
+          "bytes": 449
+        },
+        {
+          "path": "skills/evaluation/production-review/references/negative-cases.md",
+          "sha256": "8d528c822287ca058a521f49e339e506b5b5eeb42e74bd90d549475e1c30fbd7",
+          "bytes": 439
+        },
+        {
+          "path": "skills/evaluation/production-review/references/calibration.md",
+          "sha256": "d20a2c9275000e444f40bf42293bd161db3b6a5e0039bdd251a156238dc8b890",
+          "bytes": 452
         }
       ]
     },
@@ -188,29 +263,128 @@
       ]
     },
     {
-      "id": "joint-plan-editorial-review",
+      "id": "script-editorial-review",
       "purpose": "evaluation",
       "domain": "visual-media",
       "business_group": "formal-production",
-      "path": "skills/evaluation/joint-plan-editorial-review",
+      "path": "skills/evaluation/script-editorial-review",
       "content_origin": "authored",
-      "version": "1.0.1",
+      "version": "1.0.0",
       "runtime_connected": false,
       "files": [
         {
-          "path": "skills/evaluation/joint-plan-editorial-review/provenance.json",
-          "sha256": "2cea6173c7a78ee777ba6fe0c9387d760020b014864ce1cacf600c416375e51c",
-          "bytes": 562
+          "path": "skills/evaluation/script-editorial-review/provenance.json",
+          "sha256": "e3eaec2ae755cdc202d317245b53763b0f8b0a60844d7fd417af0082f08e2729",
+          "bytes": 1225
         },
         {
-          "path": "skills/evaluation/joint-plan-editorial-review/SKILL.md",
-          "sha256": "315efa2107381bc279d4601152dc563315d7fc66392fc7ded19559c25fcdb9cf",
-          "bytes": 4792
+          "path": "skills/evaluation/script-editorial-review/references/guidance.md",
+          "sha256": "5d7e3b858c1264d997ae51b4d3e747427d81de4a47073e9fee1447fb3581360c",
+          "bytes": 1885
         },
         {
-          "path": "skills/evaluation/joint-plan-editorial-review/references/guidance.md",
-          "sha256": "7f65979586ea7d9e557519fc0f013e4a4b8b203f63e7f7b221bceb58bf988b28",
-          "bytes": 1258
+          "path": "skills/evaluation/script-editorial-review/SKILL.md",
+          "sha256": "851b1f6a93a92e5874a493897481f4af6431ac473ce7818d543575262badb3d4",
+          "bytes": 1536
+        },
+        {
+          "path": "skills/evaluation/script-editorial-review/references/positive-cases.md",
+          "sha256": "83a2c05891858f18640c15d4b67e2c16eab00630b49b217c8a19cd4dfaae9da1",
+          "bytes": 660
+        },
+        {
+          "path": "skills/evaluation/script-editorial-review/references/negative-cases.md",
+          "sha256": "d4f2a45dd376670c341794811aec9ba24bf31a374e063801f2159c9d9c29e8c4",
+          "bytes": 679
+        },
+        {
+          "path": "skills/evaluation/script-editorial-review/references/calibration.md",
+          "sha256": "36010935deb40db9a5ab88f69746134b241bd3b4d3ca9d0397dc665c030f32e6",
+          "bytes": 628
+        }
+      ]
+    },
+    {
+      "id": "storyboard-editorial-review",
+      "purpose": "evaluation",
+      "domain": "visual-media",
+      "business_group": "formal-production",
+      "path": "skills/evaluation/storyboard-editorial-review",
+      "content_origin": "authored",
+      "version": "1.0.0",
+      "runtime_connected": false,
+      "files": [
+        {
+          "path": "skills/evaluation/storyboard-editorial-review/provenance.json",
+          "sha256": "6a206c708772e32f44a5d28aff42bc031354d8ac3c273050d1ba212e8b923c69",
+          "bytes": 1237
+        },
+        {
+          "path": "skills/evaluation/storyboard-editorial-review/references/guidance.md",
+          "sha256": "d7f6c8f9c71b68eccacc54c04c5330d092621626e8e2e25bdbbf0a152ebcad7e",
+          "bytes": 1906
+        },
+        {
+          "path": "skills/evaluation/storyboard-editorial-review/SKILL.md",
+          "sha256": "6a7b69350efa3092fabeb5252029ec886281b0ba4fe8ad414bdcc613ff4f19bc",
+          "bytes": 1774
+        },
+        {
+          "path": "skills/evaluation/storyboard-editorial-review/references/positive-cases.md",
+          "sha256": "3b462a0b723a52d958730bb67054612bda9e012b163fa8f527261bb653547a67",
+          "bytes": 598
+        },
+        {
+          "path": "skills/evaluation/storyboard-editorial-review/references/negative-cases.md",
+          "sha256": "df9e380a1e4d568df65097f5f518f8b53c34d705ed6ebbdbf597a8132258091e",
+          "bytes": 725
+        },
+        {
+          "path": "skills/evaluation/storyboard-editorial-review/references/calibration.md",
+          "sha256": "a201137f512082af45111b3e6bd341d8e189260892466ae55a16222ed5c581d3",
+          "bytes": 690
+        }
+      ]
+    },
+    {
+      "id": "visual-aesthetics-review",
+      "purpose": "evaluation",
+      "domain": "visual-media",
+      "business_group": "shared",
+      "path": "skills/evaluation/visual-aesthetics-review",
+      "content_origin": "authored",
+      "version": "1.0.0",
+      "runtime_connected": false,
+      "files": [
+        {
+          "path": "skills/evaluation/visual-aesthetics-review/provenance.json",
+          "sha256": "65078e237d3a16e59caf9086fc2c800d8afd76e5d9cc96fd854fc3a6736f63b7",
+          "bytes": 1064
+        },
+        {
+          "path": "skills/evaluation/visual-aesthetics-review/references/guidance.md",
+          "sha256": "13d5d537bda17fd7a8c46abede8d5b5fd3fe1b8d289a6b03e552917831f582d0",
+          "bytes": 1849
+        },
+        {
+          "path": "skills/evaluation/visual-aesthetics-review/SKILL.md",
+          "sha256": "71bdc883e6af37bb0606580eeb97a3011ad387f7a229b7c309e82e253c5ffad6",
+          "bytes": 1209
+        },
+        {
+          "path": "skills/evaluation/visual-aesthetics-review/references/positive-cases.md",
+          "sha256": "603ae29146a42fece0c9f3ed58d64e7929ebd2db400c66da3c564cea92e1057c",
+          "bytes": 598
+        },
+        {
+          "path": "skills/evaluation/visual-aesthetics-review/references/negative-cases.md",
+          "sha256": "2f882208115a35f18cfa1b2bb5c49aa561e148c60df781b47aaefc7d616178e4",
+          "bytes": 642
+        },
+        {
+          "path": "skills/evaluation/visual-aesthetics-review/references/calibration.md",
+          "sha256": "67591ac4c57d07419d3fc7f41ef142d354b18e849c63bc8f2f67a60d4d7c92fc",
+          "bytes": 761
         }
       ]
     }

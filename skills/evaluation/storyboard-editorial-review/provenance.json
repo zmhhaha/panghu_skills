@@ -1,0 +1,39 @@
+{
+  "schema": "panghu.skills.authored-provenance.v1",
+  "skill_id": "storyboard-editorial-review",
+  "version": "1.0.0",
+  "authored_scope": "Review frozen writing, shot design, technical choices and supplied timing before resource planning.",
+  "runtime_connected": false,
+  "derived_from": {
+    "skill_id": "joint-plan-editorial-review",
+    "version": "1.0.1",
+    "source_commit": "6ad96e712f2d5f81f8868c5c6052fad8769baceb"
+  },
+  "outputs": [
+    {
+      "path": "SKILL.md",
+      "sha256": "6a7b69350efa3092fabeb5252029ec886281b0ba4fe8ad414bdcc613ff4f19bc",
+      "bytes": 1774
+    },
+    {
+      "path": "references/guidance.md",
+      "sha256": "d7f6c8f9c71b68eccacc54c04c5330d092621626e8e2e25bdbbf0a152ebcad7e",
+      "bytes": 1906
+    },
+    {
+      "path": "references/positive-cases.md",
+      "sha256": "3b462a0b723a52d958730bb67054612bda9e012b163fa8f527261bb653547a67",
+      "bytes": 598
+    },
+    {
+      "path": "references/negative-cases.md",
+      "sha256": "df9e380a1e4d568df65097f5f518f8b53c34d705ed6ebbdbf597a8132258091e",
+      "bytes": 725
+    },
+    {
+      "path": "references/calibration.md",
+      "sha256": "a201137f512082af45111b3e6bd341d8e189260892466ae55a16222ed5c581d3",
+      "bytes": 690
+    }
+  ]
+}

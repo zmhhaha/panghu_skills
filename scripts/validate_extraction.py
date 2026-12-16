@@ -10,6 +10,19 @@ import re
 import subprocess
 
 ROOT=Path(__file__).resolve().parents[1]
+GROUPS = {
+    'reference-learning': {'picture-learning-review', 'video-learning-review'},
+    'animation-laboratory': {'effect-review', 'capability-review'},
+    'formal-production': {'production-review', 'script-editorial-review',
+                          'storyboard-editorial-review', 'narration-blind-review'},
+    'shared': {'visual-aesthetics-review'},
+}
+EXTRACTED = GROUPS['reference-learning'] | GROUPS['animation-laboratory'] | {'production-review'}
+CASES = {'references/positive-cases.md', 'references/negative-cases.md', 'references/calibration.md'}
+REVIEW_FILES = {'SKILL.md', 'references/guidance.md'} | CASES
+AUDIO_FILES = {'SKILL.md', 'references/calibration.md', 'references/model-qualification.md',
+               'references/protocol.md', 'references/result.schema.json',
+               'scripts/measure_pair.py', 'scripts/prepare_pair.py'}
 
 def require(ok, message):
     if not ok:raise ValueError(message)
@@ -42,8 +55,20 @@ def references(package):
     front=entry.split('---',2)[1]
     require(re.search(r'^name: '+re.escape(package.name)+r'\s*$',front,re.M) is not None,'Skill name mismatch')
     require(re.search(r'^description: .+',front,re.M) is not None,'missing description')
-    for target in re.findall(r'\]\(([^)]+)\)',entry):
+    links = set(re.findall(r'\]\(([^)]+)\)', entry))
+    if package.name != 'narration-blind-review':
+        require(REVIEW_FILES - {'SKILL.md'} <= links, 'missing guidance or calibration link')
+    for target in links:
         if not target.startswith(('http://','https://')):file(package,target)
+
+def inventory(rows, expected):
+    paths = [row['path'] for row in rows]
+    require(set(paths) == expected and len(paths) == len(expected), 'missing, duplicate or unexpected package file')
+    for row in rows:
+        require(type(row.get('bytes')) is int and row['bytes'] > 0, 'invalid file length')
+
+def package_files(skill_id):
+    return AUDIO_FILES if skill_id == 'narration-blind-review' else REVIEW_FILES
 
 def verify_authored(package, index, meta):
     require(meta['schema'] == 'panghu.skills.authored-provenance.v1', 'unexpected authored provenance schema')
@@ -52,11 +77,7 @@ def verify_authored(package, index, meta):
     front = file(package, 'SKILL.md').decode('utf8').split('---', 2)[1]
     require(f'\n  version: "{meta["version"]}"\n' in front, 'entrypoint version mismatch')
     require(meta['runtime_connected'] is False and index['runtime_connected'] is False, 'unverified runtime state')
-    output_paths = {row['path'] for row in meta['outputs']}
-    require(len(output_paths) == len(meta['outputs']) and 'SKILL.md' in output_paths
-            and 'provenance.json' not in output_paths, 'invalid authored Skill outputs')
-    expected = {f'{index["path"]}/{path}' for path in output_paths | {'provenance.json'}}
-    require({row['path'] for row in index['files']} == expected, 'authored Skill catalog files mismatch')
+    inventory(meta['outputs'], package_files(package.name))
     for row in meta['outputs']:
         checked(package, row['path'], row['sha256'], row['bytes'])
     return dict(id=package.name, version=meta['version'], content_origin='authored', runtime_connected=False)
@@ -67,6 +88,11 @@ def verify_extraction(package, index, meta, source):
     require(meta['source_commit']==commit and meta['runtime_connected'] is False,'unverified runtime state')
     count=0
     if meta['schema']=='panghu.evaluation-skill-provenance.v1':
+        require(meta['skill_name'] == package.name and meta['guidance']['path'] == 'references/guidance.md'
+                and meta['entrypoint']['path'] == 'SKILL.md', 'extraction Skill identity mismatch')
+        inventory(meta['authored_references'], CASES)
+        for row in meta['authored_references']:
+            checked(package, row['path'], row['sha256'], row['bytes'])
         sources={row['source_path']:row for row in meta['sources']}
         for row in sources.values():
             original=checked(ROOT,row['snapshot_path'],row['snapshot_sha256'],row['source_bytes'])
@@ -109,6 +135,8 @@ def verify_extraction(package, index, meta, source):
                     'authored guidance provenance mismatch')
         checked(package,meta['entrypoint']['path'],meta['entrypoint']['sha256'])
     elif meta['schema']=='panghu.skills.extraction-provenance.v1':
+        require(meta['skill_id'] == package.name, 'production Skill identity mismatch')
+        inventory(meta['outputs'], REVIEW_FILES)
         require(not meta['published'] and not meta['admitted'] and not meta['evaluation_standard_changed'],
                 'unexpected publication or standard change')
         sources={}
@@ -138,6 +166,9 @@ def verify_extraction(package, index, meta, source):
 
 
 def verify(package, index, source=None):
+    skill = index['id']
+    expected = {index['path'] + '/' + path for path in package_files(skill) | {'provenance.json'}}
+    inventory(index['files'], expected)
     meta = document(package, 'provenance.json')
     references(package)
     for row in index['files']:
@@ -147,27 +178,44 @@ def verify(package, index, source=None):
     return verify_extraction(package, index, meta, source)
 
 
-def main():
-    parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--source-repo',type=Path,help='verify originals against the recorded Git commit')
-    args=parser.parse_args();catalog=document(ROOT,'catalog.json')
+def verify_catalog(catalog, source=None):
+    require(catalog['schema'] == 'panghu.skills.catalog.v1', 'unexpected catalog schema')
     require(catalog['runtime_connected'] is False,'unexpected catalog state')
     skill_ids = [index['id'] for index in catalog['skills']]
     require(len(skill_ids) == len(set(skill_ids)), 'duplicate catalog Skill')
-    require(sum('source_commit' in index for index in catalog['skills']) == 5, 'unexpected extraction count')
+    require(set(skill_ids) == set().union(*GROUPS.values()), 'unexpected evaluation Skill set')
+    for index in catalog['skills']:
+        skill = index['id']
+        domain = 'spoken-audio' if skill == 'narration-blind-review' else 'visual-media'
+        require(skill in GROUPS.get(index['business_group'], ()) and index['domain'] == domain
+                and index['purpose'] == 'evaluation' and index['path'] == 'skills/evaluation/' + skill
+                and index['runtime_connected'] is False, 'catalog Skill metadata mismatch')
+        if skill in EXTRACTED:
+            require(index.get('source_commit') == catalog['source_commit'] and 'content_origin' not in index,
+                    'unexpected extraction origin')
+        else:
+            require(index.get('content_origin') == 'authored' and 'source_commit' not in index,
+                    'unexpected authored origin')
     for row in catalog['baseline_files']:checked(ROOT,row['path'],row['sha256'],row['bytes'])
     audio=document(ROOT,'baselines/production/audio-and-synchronization-scope.json')
     require(audio['llm_audio_review_exists'] is False and audio['audio_guidance_skill_created'] is False,
             'unverified audio evaluation capability')
-    if args.source_repo is not None:
+    if source is not None:
         for row in audio['existing_framework_checks']:
-            require(sha(git_bytes(args.source_repo,audio['source_commit'],row['source_path']))==row['source_git_sha256'],
+            require(sha(git_bytes(source,audio['source_commit'],row['source_path']))==row['source_git_sha256'],
                     'audio framework source changed')
     results=[]
     for index in catalog['skills']:
         package=ROOT/index['path']
         require(package.name==index['id'],'catalog Skill mismatch')
-        results.append(verify(package,index,args.source_repo))
+        results.append(verify(package,index,source))
+    return results
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--source-repo',type=Path,help='verify originals against the recorded Git commit')
+    args=parser.parse_args()
+    results=verify_catalog(document(ROOT, 'catalog.json'), args.source_repo)
     print(json.dumps(dict(status='passed',skills=results,model_requests=0,
         verification_scope='original_excerpts_and_authored_skill_files'),sort_keys=True))
 
