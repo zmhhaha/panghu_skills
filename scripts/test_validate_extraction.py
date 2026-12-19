@@ -11,10 +11,11 @@ class CatalogChecks(unittest.TestCase):
 
     def test_review_inventory_and_sources(self):
         results = audit.verify_catalog(self.catalog)
-        self.assertEqual(len(results), 9)
+        self.assertEqual(len(results), 11)
         self.assertEqual(sum(r.get('original_excerpts', 0) for r in results), 35)
         self.assertEqual({r['id'] for r in results}, {
             'script-editorial-review', 'storyboard-editorial-review', 'visual-aesthetics-review',
+            'art-design-review', 'character-performance-review',
             'production-review', 'effect-review', 'capability-review', 'narration-blind-review',
             'picture-learning-review', 'video-learning-review'})
 
@@ -35,6 +36,8 @@ class CatalogChecks(unittest.TestCase):
 
     def test_required_files_and_case_references_are_checked(self):
         for skill, suffix in (('visual-aesthetics-review', 'positive-cases.md'),
+                              ('art-design-review', 'guidance.md'),
+                              ('character-performance-review', 'calibration.md'),
                               ('script-editorial-review', 'negative-cases.md'),
                               ('effect-review', 'calibration.md'),
                               ('narration-blind-review', 'protocol.md')):

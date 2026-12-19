@@ -1,10 +1,10 @@
 # Panghu Skills
 
-集中管理 Panghu 服务使用的评价标准、出处和校准用例。当前目录包含九个评价 Skill。
+集中管理 Panghu 服务使用的评价标准、出处和校准用例。当前目录包含十一个评价 Skill。
 
 ## 当前分组
 
-视觉美学标准供五种视觉业务复用。正式制作按录制前的文稿、录音、画面策划和实际成片分别评价。
+视觉美学标准供七种视觉业务复用。正式制作分别评价文稿、录音、画面策划、美术原画、角色试演和实际影片。
 
 | 业务组 | 评价 Skill | 现有评价范围 |
 | --- | --- | --- |
@@ -16,6 +16,8 @@
 | 正式制作第 2 阶段 | [文稿编审](skills/evaluation/script-editorial-review/SKILL.md) | 录制前审核剧本、事实、逐段旁白、读音标注和节奏风险，静音项目只审剧本 |
 | 声音学习 / 正式制作第 3 阶段 | [旁白盲听评价](skills/evaluation/narration-blind-review/SKILL.md) | 匿名音频双顺序比较、原生音频听评、客观测量与真人校准 |
 | 正式制作第 4 阶段 | [画面策划合稿编审](skills/evaluation/storyboard-editorial-review/SKILL.md) | 资源规划前，对照已确认文字、时间轴、创意分镜和技术方案 |
+| 正式制作 5.1 | [美术设计评价](skills/evaluation/art-design-review/SKILL.md) | 在实际样张上核对轮廓、比例、辨识度、风格和复用条件 |
+| 正式制作 5.2 | [角色表演评价](skills/evaluation/character-performance-review/SKILL.md) | 在试演样帧上核对动机、表情、重心、关节、道具接触与遮挡 |
 | 正式制作第 6、7 阶段 | [正式视频评价](skills/evaluation/production-review/SKILL.md) | 以实际预演和草稿的样帧检查信息传达、动作与连续性 |
 
 原 `joint-plan-editorial-review` 已拆为文稿和合稿两次独立编审。旧文件可从 Git 历史追溯。录音后发现严重文字问题，合稿编审需说明影响范围，退回文稿流程修订，重新录制受影响的单元，并复核其时间轴与镜头。
@@ -24,7 +26,7 @@
 
 ## 内容与运行状态
 
-五个原业务 Skill 的 `references/guidance.md` 保留原文提取范围和已有增补，`baselines/` 保存来源。文稿编审、合稿编审与视觉美学评价使用各自的版本和来源记录。八个非音频包均有 `references/positive-cases.md`、`references/negative-cases.md`、`references/calibration.md`。这些是为校准编写的假设用例，不得引用为用户项目的实测结果。旁白包沿用独立音频协议和校准文件。
+五个原业务 Skill 的 `references/guidance.md` 保留原文提取范围和已有增补，`baselines/` 保存来源。文稿编审、合稿编审、美术设计、角色表演与视觉美学评价使用各自的版本和来源记录。十个非音频包均有 `references/positive-cases.md`、`references/negative-cases.md`、`references/calibration.md`。这些是为校准编写的假设用例，不得引用为用户项目的实测结果。旁白包沿用独立音频协议和校准文件。
 
 修改规则后，用同一批证据复核原标准与新标准，记录漏判、误判和证据不足的情况。将变更文件的字节数、SHA-256 记入对应 `provenance.json`，再更新 `catalog.json` 中的文件清单，包含来源记录本身。五个原业务包只增补案例时，保留原始提取片段和已有正文摘要。新编写的包还要同步入口、来源记录与目录中的版本号。
 

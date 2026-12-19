@@ -1,0 +1,34 @@
+{
+  "schema": "panghu.skills.authored-provenance.v1",
+  "skill_id": "art-design-review",
+  "version": "1.0.0",
+  "authored_scope": "Inspect design identity, silhouette, legibility and reuse on supplied studio artwork.",
+  "runtime_connected": false,
+  "outputs": [
+    {
+      "path": "SKILL.md",
+      "sha256": "bf8c3a9d9bcbdeeb7f229ee1c2701488c3e4729128feda658aa692efbd05fdde",
+      "bytes": 917
+    },
+    {
+      "path": "references/guidance.md",
+      "sha256": "ae2efe4f4f35ded09ab4c0e46d4c9042f6ff4e5d20b2f2dd3d6091e51467d4df",
+      "bytes": 1613
+    },
+    {
+      "path": "references/positive-cases.md",
+      "sha256": "6d30322f57b55a4e1c2bfd333b6e3676d6966612a7215c2b4081b17c9de3655b",
+      "bytes": 504
+    },
+    {
+      "path": "references/negative-cases.md",
+      "sha256": "90f36e214dd174b53abab412cc649ff7d4f62cd5734dc374b374bf1d53034b48",
+      "bytes": 497
+    },
+    {
+      "path": "references/calibration.md",
+      "sha256": "d1c48c6f0be27dd428498fb667ef9805277c636fc232a9aa5ef8ba10de265a46",
+      "bytes": 563
+    }
+  ]
+}

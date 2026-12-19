@@ -387,6 +387,90 @@
           "bytes": 761
         }
       ]
+    },
+    {
+      "id": "art-design-review",
+      "purpose": "evaluation",
+      "domain": "visual-media",
+      "business_group": "formal-production",
+      "path": "skills/evaluation/art-design-review",
+      "content_origin": "authored",
+      "version": "1.0.0",
+      "runtime_connected": false,
+      "files": [
+        {
+          "path": "skills/evaluation/art-design-review/provenance.json",
+          "sha256": "2ea833097a04ef6f9e9c5e995b1f3f3fffcf1df648bbfc5cb149974c0fe775a4",
+          "bytes": 1052
+        },
+        {
+          "path": "skills/evaluation/art-design-review/SKILL.md",
+          "sha256": "bf8c3a9d9bcbdeeb7f229ee1c2701488c3e4729128feda658aa692efbd05fdde",
+          "bytes": 917
+        },
+        {
+          "path": "skills/evaluation/art-design-review/references/guidance.md",
+          "sha256": "ae2efe4f4f35ded09ab4c0e46d4c9042f6ff4e5d20b2f2dd3d6091e51467d4df",
+          "bytes": 1613
+        },
+        {
+          "path": "skills/evaluation/art-design-review/references/positive-cases.md",
+          "sha256": "6d30322f57b55a4e1c2bfd333b6e3676d6966612a7215c2b4081b17c9de3655b",
+          "bytes": 504
+        },
+        {
+          "path": "skills/evaluation/art-design-review/references/negative-cases.md",
+          "sha256": "90f36e214dd174b53abab412cc649ff7d4f62cd5734dc374b374bf1d53034b48",
+          "bytes": 497
+        },
+        {
+          "path": "skills/evaluation/art-design-review/references/calibration.md",
+          "sha256": "d1c48c6f0be27dd428498fb667ef9805277c636fc232a9aa5ef8ba10de265a46",
+          "bytes": 563
+        }
+      ]
+    },
+    {
+      "id": "character-performance-review",
+      "purpose": "evaluation",
+      "domain": "visual-media",
+      "business_group": "formal-production",
+      "path": "skills/evaluation/character-performance-review",
+      "content_origin": "authored",
+      "version": "1.0.0",
+      "runtime_connected": false,
+      "files": [
+        {
+          "path": "skills/evaluation/character-performance-review/provenance.json",
+          "sha256": "4dafc30ce9f3a7abb1d154b3419c05652883f008d1c0db467ae1119e2e9eaa46",
+          "bytes": 1051
+        },
+        {
+          "path": "skills/evaluation/character-performance-review/SKILL.md",
+          "sha256": "1789978c27ad61f2d9cd7a5759edab50fdc6aa80fe3cfd8e2db0f3168e8f1c65",
+          "bytes": 998
+        },
+        {
+          "path": "skills/evaluation/character-performance-review/references/guidance.md",
+          "sha256": "6d4bccbcaec7d54d2bfaf14b0582df27466686550671edbceea82ffdd40e9978",
+          "bytes": 1889
+        },
+        {
+          "path": "skills/evaluation/character-performance-review/references/positive-cases.md",
+          "sha256": "641f9553e798dde2f2dedcaf13cf39cc112269114a4c9572335e6bd6f6d800dc",
+          "bytes": 400
+        },
+        {
+          "path": "skills/evaluation/character-performance-review/references/negative-cases.md",
+          "sha256": "2dac66f67676973c04ebc85939eace225f1fbb1000adc83a11618e49e3b420bb",
+          "bytes": 512
+        },
+        {
+          "path": "skills/evaluation/character-performance-review/references/calibration.md",
+          "sha256": "cdc70c0249ea6e279f83325ab68f5cbe215013ec915bbc894ab6f1006fa6a61b",
+          "bytes": 502
+        }
+      ]
     }
   ],
   "baseline_files": [

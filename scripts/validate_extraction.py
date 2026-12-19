@@ -14,7 +14,8 @@ GROUPS = {
     'reference-learning': {'picture-learning-review', 'video-learning-review'},
     'animation-laboratory': {'effect-review', 'capability-review'},
     'formal-production': {'production-review', 'script-editorial-review',
-                          'storyboard-editorial-review', 'narration-blind-review'},
+                          'storyboard-editorial-review', 'narration-blind-review',
+                          'art-design-review', 'character-performance-review'},
     'shared': {'visual-aesthetics-review'},
 }
 EXTRACTED = GROUPS['reference-learning'] | GROUPS['animation-laboratory'] | {'production-review'}

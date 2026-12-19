@@ -1,0 +1,34 @@
+{
+  "schema": "panghu.skills.authored-provenance.v1",
+  "skill_id": "character-performance-review",
+  "version": "1.0.0",
+  "authored_scope": "Inspect acting, body mechanics and contact in supplied rehearsal samples.",
+  "runtime_connected": false,
+  "outputs": [
+    {
+      "path": "SKILL.md",
+      "sha256": "1789978c27ad61f2d9cd7a5759edab50fdc6aa80fe3cfd8e2db0f3168e8f1c65",
+      "bytes": 998
+    },
+    {
+      "path": "references/guidance.md",
+      "sha256": "6d4bccbcaec7d54d2bfaf14b0582df27466686550671edbceea82ffdd40e9978",
+      "bytes": 1889
+    },
+    {
+      "path": "references/positive-cases.md",
+      "sha256": "641f9553e798dde2f2dedcaf13cf39cc112269114a4c9572335e6bd6f6d800dc",
+      "bytes": 400
+    },
+    {
+      "path": "references/negative-cases.md",
+      "sha256": "2dac66f67676973c04ebc85939eace225f1fbb1000adc83a11618e49e3b420bb",
+      "bytes": 512
+    },
+    {
+      "path": "references/calibration.md",
+      "sha256": "cdc70c0249ea6e279f83325ab68f5cbe215013ec915bbc894ab6f1006fa6a61b",
+      "bytes": 502
+    }
+  ]
+}
