@@ -1,34 +1,34 @@
 {
   "schema": "panghu.skills.authored-provenance.v1",
   "skill_id": "art-design-review",
-  "version": "1.0.0",
-  "authored_scope": "Inspect design identity, silhouette, legibility and reuse on supplied studio artwork.",
+  "version": "1.1.0",
+  "authored_scope": "Inspect design identity, silhouette, legibility and reuse on supplied studio artwork. Evaluate style recognizability, execution and applicable pixel craft against the brief and reference.",
   "runtime_connected": false,
   "outputs": [
     {
       "path": "SKILL.md",
-      "sha256": "bf8c3a9d9bcbdeeb7f229ee1c2701488c3e4729128feda658aa692efbd05fdde",
-      "bytes": 917
+      "sha256": "e4ae9acc938c0786f265126490c22c8f52bceed609709463cd40aa7119e46a84",
+      "bytes": 1200
     },
     {
       "path": "references/guidance.md",
-      "sha256": "ae2efe4f4f35ded09ab4c0e46d4c9042f6ff4e5d20b2f2dd3d6091e51467d4df",
-      "bytes": 1613
+      "sha256": "55ddc1bc40b668a4ef46ddd719ec2588e66de89fc70106556157cd3d77cb5d57",
+      "bytes": 5416
     },
     {
       "path": "references/positive-cases.md",
-      "sha256": "6d30322f57b55a4e1c2bfd333b6e3676d6966612a7215c2b4081b17c9de3655b",
-      "bytes": 504
+      "sha256": "9fdaa4bfc0195c01cae7611f377d151fa19ac36644386af410af3ab02dcf2990",
+      "bytes": 833
     },
     {
       "path": "references/negative-cases.md",
-      "sha256": "90f36e214dd174b53abab412cc649ff7d4f62cd5734dc374b374bf1d53034b48",
-      "bytes": 497
+      "sha256": "e46b2043995abcdad751368f7076792ece9778faacc4eb3111245e07c429112e",
+      "bytes": 927
     },
     {
       "path": "references/calibration.md",
-      "sha256": "d1c48c6f0be27dd428498fb667ef9805277c636fc232a9aa5ef8ba10de265a46",
-      "bytes": 563
+      "sha256": "e5b1120a5a97197de09075a348acf26d71e7790e5e29748a23dae4006ab5d08f",
+      "bytes": 1022
     }
   ]
 }
