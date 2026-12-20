@@ -72,6 +72,20 @@ class CatalogChecks(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'version mismatch'):
             audit.verify(audit.ROOT / row['path'], row)
 
+    def test_studio_decision_markers_in_runtime_guidance_and_cases(self):
+        # The host appends guidance and examples to the prompt. SKILL.md is archived.
+        for skill in ('art-design-review', 'character-performance-review'):
+            with self.subTest(skill=skill):
+                root = audit.ROOT / self.rows[skill]['path']
+                guidance = audit.file(root, 'references/guidance.md').decode('utf8')
+                self.assertIn('【风格评分 A/B/C】', guidance)
+                for label, cases in (('保留', 'positive-cases'), ('修订', 'negative-cases'),
+                                     ('补看', 'calibration'), ('技术阻断', 'calibration')):
+                    marker = f'【{label}】'
+                    self.assertIn(marker, guidance)
+                    document = audit.file(root, f'references/{cases}.md').decode('utf8')
+                    self.assertIn(marker, document)
+
 
 if __name__ == '__main__':
     unittest.main()

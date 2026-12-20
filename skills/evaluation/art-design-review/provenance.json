@@ -1,34 +1,34 @@
 {
   "schema": "panghu.skills.authored-provenance.v1",
   "skill_id": "art-design-review",
-  "version": "1.1.0",
-  "authored_scope": "Inspect design identity, silhouette, legibility and reuse on supplied studio artwork. Evaluate style recognizability, execution and applicable pixel craft against the brief and reference.",
+  "version": "1.2.0",
+  "authored_scope": "Inspect design identity, silhouette, legibility and reuse on supplied studio artwork. Evaluate style recognizability, execution and applicable pixel craft against the brief and reference. Distinguish evidence gaps, technical faults and visible mismatches. Preserve understated expressions when supported by context.",
   "runtime_connected": false,
   "outputs": [
     {
       "path": "SKILL.md",
-      "sha256": "e4ae9acc938c0786f265126490c22c8f52bceed609709463cd40aa7119e46a84",
-      "bytes": 1200
+      "sha256": "a0f09fba8931bee39492d00ac8cd5b91f5b232a39a77384fdfdc2c2dcc7bd8fc",
+      "bytes": 1236
     },
     {
       "path": "references/guidance.md",
-      "sha256": "55ddc1bc40b668a4ef46ddd719ec2588e66de89fc70106556157cd3d77cb5d57",
-      "bytes": 5416
+      "sha256": "69fcf1b32b907a40c08fb8e335332df0fa8d58ee26cd67667f04bd60b382a67f",
+      "bytes": 7359
     },
     {
       "path": "references/positive-cases.md",
-      "sha256": "9fdaa4bfc0195c01cae7611f377d151fa19ac36644386af410af3ab02dcf2990",
-      "bytes": 833
+      "sha256": "466418f04a9c25ee8df40e2e3fdfd99a49dfcc89e07367cd15e9b428efccd827",
+      "bytes": 1154
     },
     {
       "path": "references/negative-cases.md",
-      "sha256": "e46b2043995abcdad751368f7076792ece9778faacc4eb3111245e07c429112e",
-      "bytes": 927
+      "sha256": "ebbfee0922e971f9958eb3cab3a87d36ca1bda575163cf0cd1c4b112ecc3d611",
+      "bytes": 1222
     },
     {
       "path": "references/calibration.md",
-      "sha256": "e5b1120a5a97197de09075a348acf26d71e7790e5e29748a23dae4006ab5d08f",
-      "bytes": 1022
+      "sha256": "a6d952c65b00d5d7600bfe52b8091119ba1883142a903e453154ef0021f059ac",
+      "bytes": 1425
     }
   ]
 }

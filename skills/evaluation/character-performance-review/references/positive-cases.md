@@ -1,5 +1,7 @@
 # Performances with clear intent
 
+【保留】 A concentrated face could read as stern in isolation. In the wide shot the gaze settles on a loose thread, the shoulders ease forward and the hands gently guide the needle. The nearly still mouth fits the quiet action. No larger reaction is needed.
+
 Before opening a case, the actor leans toward the clasp and the eyes drop. The brows lift only once the lid opens. The reaction is small and easy to read. Keep the delay.
 
 A performer moves one foot closer before reaching for a high shelf. The shoulder tilts, the elbow stays bent and the thumb overlaps the rim at pickup. The small overlap makes the grip credible.

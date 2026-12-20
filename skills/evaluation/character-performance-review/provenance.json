@@ -1,34 +1,34 @@
 {
   "schema": "panghu.skills.authored-provenance.v1",
   "skill_id": "character-performance-review",
-  "version": "1.1.0",
-  "authored_scope": "Inspect acting, body mechanics and contact in supplied rehearsal samples. Evaluate style recognizability, execution and applicable pixel craft against the brief and reference.",
+  "version": "1.2.0",
+  "authored_scope": "Inspect acting, body mechanics and contact in supplied rehearsal samples. Evaluate style recognizability, execution and applicable pixel craft against the brief and reference. Distinguish evidence gaps, technical faults and visible mismatches. Preserve understated expressions when supported by context.",
   "runtime_connected": false,
   "outputs": [
     {
       "path": "SKILL.md",
-      "sha256": "5e278499caaeb743a5cb448a2891679931c1762358f4a1e29dc950ff83acf47b",
-      "bytes": 1281
+      "sha256": "bc320d0727e90fb2c1176a9a306c7cd1cecc3bd82d923f9fda0fecd3cf2603b4",
+      "bytes": 1305
     },
     {
       "path": "references/guidance.md",
-      "sha256": "f2ef11456585e92f6f1ad6fb4f47ee85f724e089e9314e704dd39a76259301b7",
-      "bytes": 5959
+      "sha256": "d90b44b853a161d54251de25515bfda6940781a94fcf0c35314816b3e12a58e5",
+      "bytes": 7940
     },
     {
       "path": "references/positive-cases.md",
-      "sha256": "4450ed88d84760c2f42595e9af80d6af06b038e1fef344b6cc51ef5f32b7fe07",
-      "bytes": 704
+      "sha256": "1293e1cdfdc3f1a898e1fdf3e90573c2d927e2dc8183d52b346c2fa259bdf542",
+      "bytes": 967
     },
     {
       "path": "references/negative-cases.md",
-      "sha256": "03573b0e2dcd372e7f29f6ff9cf67adbbe13f4bc60ea4fb95c93daa1504d5c30",
-      "bytes": 841
+      "sha256": "d389345d6cbcded446ae628f669a3ed0c98735ef7aa009c8cdae906505c8c6b3",
+      "bytes": 1110
     },
     {
       "path": "references/calibration.md",
-      "sha256": "9771ae424f12f93b962dd2ed214a256eba4ddcc5eef8b7beb960b5af2e219c44",
-      "bytes": 920
+      "sha256": "177c98b472e4a9f1a161b76542a1c2a719829bea83ba8789b35ac7dca853a7b4",
+      "bytes": 1660
     }
   ]
 }

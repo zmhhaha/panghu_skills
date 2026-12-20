@@ -1,10 +1,12 @@
 # Acting and contact in a sampled rehearsal
 
-Read the requested action and its motivation. Track each take separately in the supplied order, matching body and face crops from the same instant. Use the sheet identifier and the supplied frame number or panel location for each finding. Cite the visible contrast between samples when judging a change. The contact window and emotion names describe the intent. Judge what the actual poses convey.
+For a blind observation, use the host's anonymous panel IDs and record the first impression, plausible alternate readings and uncertainty. Never infer chronology or labels from shuffled panel order. Only call an observation blind when the host actually withheld the labels, author, settings and self-assessment.
 
-Check where the eyes lead and when the character notices the target. Compare the head angle, lids, brows and mouth at anticipation, commitment and reaction. A subtle change can carry a thought. If the response reads as identical across a required emotional reversal, locate the missed beat and choose one adjustment that preserves the character.
+For the contextual review, read the requested action and motivation. Track each take separately by the supplied chronology. Match body and face crops from the same instant. Cite the sheet and supplied frame number or panel location. Compare the observed reading with the intended beat at actual shot size. The contact window and emotion names describe intent.
 
-Follow the support foot, pelvis, torso and shoulder through a weight shift. Inspect waist continuity, elbow direction, arm length, wrists and the silhouette of the active hand. Check whether a planted foot has a stable reference before attributing sliding to the performer. Allow foreshortening, deliberate exaggeration and mirrored takes.
+Start with style unity, identity and silhouette. Check whether the face uses the same level of simplification as the body. Then assess restraint, personality, naturalness and clarity in context. Follow the eyes, head, posture and mouth through anticipation, action and reaction. Covering the mouth is an optional diagnostic. A subtle shift can carry a thought. An ambiguous face alone cannot establish a failed action. For breathlessness, check the recovery of the chest and shoulders across adjacent samples. Request the missing beats before deciding whether an apparent worry is a misreading.
+
+Follow the support foot, pelvis, torso and shoulder through a weight shift. For a stride, check both sides through a full cycle, including landing and any flight phase. A stop pose cannot establish a running fault or confirm its repair. Inspect waist continuity, arm length, elbow direction, wrists and the active hand. Check a planted foot against a stable ground reference before calling a slide. Allow foreshortening, near-equal limb scale over short distances, deliberate exaggeration and mirrored takes.
 
 For requested interactions, verify the object, approach, grip or touch and release at the sampled moments that actually show them. A forearm passing behind a book may be intentional. A hand held visibly short of a moving handle during the grip breaks the interaction. Prefer bringing the body into reach, turning the torso or revising a pose over stretching the limb.
 
@@ -17,6 +19,18 @@ Treat the requested style as a production requirement. Read the brief and any st
 Score each applicable requirement separately. Give 0 for missing, contradictory or unverifiable evidence, 1 for partial delivery or a visible shortfall against the required craft, 2 for clear delivery at target size meeting the brief and any applicable reference level, and 3 for an evidenced improvement in clarity or character acting while preserving the style. Explain uncertainty when evidence is missing and request the precise view needed. Never average scores. Any score below 2 requires a concrete issue and `passed=false`. Group shared causes once. Keep all existing identity, legibility, acting and interaction checks. A style score alone cannot approve the work. Keep subjective preferences advisory.
 
 Begin the existing Chinese `summary` with `【风格评分 A/B/C】`. Replace the letters with the integer scores for 风格辨识度, 风格完成度 and 像素绘制质量 in that order. Use ASCII digits and slashes. Only when the brief calls for a non-pixel medium use `-` for C. A weak pixel attempt still needs a number. A failing pixel example begins `【风格评分 1/1/0】`. A failing ink example begins `【风格评分 2/1/-】`. With a project reference, follow the prefix with 【轮廓】, 【光影】 and 【表情】. For each, cite a candidate view or beat and explain which visible difference matches, falls short of or exceeds the reference and why it matters. A feature inventory is insufficient. When a comparison is unsupported, say which evidence is missing. Keep the summary within 400 characters. Keep scores inside the summary and fixes in the existing issues list. Preserve the five shared aesthetics fields and the host output format.
+
+## Decisions in the existing review
+
+Pass only when the required evidence supports the work. Keep `issues` empty on a pass and include 【保留】 in the summary after the required style assessment. Name the successful choice. A strong first draft can pass unchanged. Treat revision count, added detail and the size of the expression change as neutral. A model opinion cannot grant user acceptance or publication rights.
+
+For a failed review use `passed=false` and prefix each Chinese issue with exactly one of these labels.
+
+- 【补看】 Identify the missing, mismatched or unreadable view needed to judge a requirement. Request evidence without prescribing a redraw. A zero caused by missing evidence says nothing about drawing quality.
+- 【修订】 Locate a visible mismatch, explain what viewers are likely to read and describe the intended impression. Preserve what works. Leave facial coordinates to the artist.
+- 【技术阻断】 Cite a visible technical failure that prevents the required use, such as a detached hand in an unobstructed grip. Rule out intentional separation or occlusion first. A preference or an uncertain observation cannot establish this failure.
+
+Keep the existing fields. Limit the list to six distinct required actions, each at most 400 characters.
 
 ## What to score across the rehearsal
 
