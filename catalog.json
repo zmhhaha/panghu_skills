@@ -180,8 +180,8 @@
       "files": [
         {
           "path": "skills/evaluation/production-review/provenance.json",
-          "sha256": "0bff653b8a407c77de8e84738cdaf4ef6634e8d15c57698cacef8b750a51fc15",
-          "bytes": 7334
+          "sha256": "d854490683c25244ba7a7df5df6032c83350fee35c0a25bfebed69b4ed9724de",
+          "bytes": 7774
         },
         {
           "path": "skills/evaluation/production-review/references/guidance.md",
@@ -190,25 +190,26 @@
         },
         {
           "path": "skills/evaluation/production-review/SKILL.md",
-          "sha256": "52679839d0820e1655120b89e9841281adff2a056a49038564600ee197f48436",
-          "bytes": 710
+          "sha256": "88c02a5ef12ea91efbec2421685113f33fa5244085a56883e6fd8f071204baca",
+          "bytes": 1098
         },
         {
           "path": "skills/evaluation/production-review/references/positive-cases.md",
-          "sha256": "2c5f2e331b0b012687f5579b1065733639e1c0be3e76d586f12f01f64f820994",
-          "bytes": 449
+          "sha256": "68e647242acfaa08fed490491e0d88c35007e444381cd508e474186f10e1217d",
+          "bytes": 971
         },
         {
           "path": "skills/evaluation/production-review/references/negative-cases.md",
-          "sha256": "8d528c822287ca058a521f49e339e506b5b5eeb42e74bd90d549475e1c30fbd7",
-          "bytes": 439
+          "sha256": "634dc7a584d0b2eb29b79fd7883e233aa7fc6995bb1997ea47b62b83f211b99a",
+          "bytes": 1003
         },
         {
           "path": "skills/evaluation/production-review/references/calibration.md",
-          "sha256": "d20a2c9275000e444f40bf42293bd161db3b6a5e0039bdd251a156238dc8b890",
-          "bytes": 452
+          "sha256": "3063efc745098d9e5728c9b3b280863b2c1463f63288afedb7933b5d862f1628",
+          "bytes": 3229
         }
-      ]
+      ],
+      "version": "1.1.0"
     },
     {
       "id": "narration-blind-review",
@@ -437,23 +438,23 @@
       "business_group": "formal-production",
       "path": "skills/evaluation/character-performance-review",
       "content_origin": "authored",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "runtime_connected": false,
       "files": [
         {
           "path": "skills/evaluation/character-performance-review/provenance.json",
-          "sha256": "fc8451d122c2e97eccf756fcc922746f941aa9b4351629ad45171b2b0d7bd7ce",
-          "bytes": 1284
+          "sha256": "5b3dcd6191ecdcd5ef3700abdfe94b281fd4430f16c9ad206ce7da7efdd7a000",
+          "bytes": 1484
         },
         {
           "path": "skills/evaluation/character-performance-review/SKILL.md",
-          "sha256": "bc320d0727e90fb2c1176a9a306c7cd1cecc3bd82d923f9fda0fecd3cf2603b4",
-          "bytes": 1305
+          "sha256": "97b0ccdf6a25a190e962c56c74e0325ce177b1bc9c5ccf6d9f6fa3c0db867f1c",
+          "bytes": 1624
         },
         {
           "path": "skills/evaluation/character-performance-review/references/guidance.md",
-          "sha256": "d90b44b853a161d54251de25515bfda6940781a94fcf0c35314816b3e12a58e5",
-          "bytes": 7940
+          "sha256": "8c676cdd489ad37a77696f5b0b1200f6732a0d6a3becec35078345f993f13798",
+          "bytes": 9292
         },
         {
           "path": "skills/evaluation/character-performance-review/references/positive-cases.md",
@@ -467,8 +468,8 @@
         },
         {
           "path": "skills/evaluation/character-performance-review/references/calibration.md",
-          "sha256": "177c98b472e4a9f1a161b76542a1c2a719829bea83ba8789b35ac7dca853a7b4",
-          "bytes": 1660
+          "sha256": "2165a11051b10254474a26e788dda2899c3bd11aefde625172d34c466c6edb88",
+          "bytes": 2595
         }
       ]
     }

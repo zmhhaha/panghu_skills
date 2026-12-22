@@ -51,9 +51,9 @@
   "model_requests": 0,
   "outputs": [
     {
-      "bytes": 710,
+      "bytes": 1098,
       "path": "SKILL.md",
-      "sha256": "52679839d0820e1655120b89e9841281adff2a056a49038564600ee197f48436"
+      "sha256": "88c02a5ef12ea91efbec2421685113f33fa5244085a56883e6fd8f071204baca"
     },
     {
       "bytes": 1995,
@@ -61,19 +61,19 @@
       "sha256": "6da49dc59bc4072e1c53d9a0a751fe6bfd9beae3aa42973d0563199779774877"
     },
     {
-      "bytes": 449,
+      "bytes": 971,
       "path": "references/positive-cases.md",
-      "sha256": "2c5f2e331b0b012687f5579b1065733639e1c0be3e76d586f12f01f64f820994"
+      "sha256": "68e647242acfaa08fed490491e0d88c35007e444381cd508e474186f10e1217d"
     },
     {
-      "bytes": 439,
+      "bytes": 1003,
       "path": "references/negative-cases.md",
-      "sha256": "8d528c822287ca058a521f49e339e506b5b5eeb42e74bd90d549475e1c30fbd7"
+      "sha256": "634dc7a584d0b2eb29b79fd7883e233aa7fc6995bb1997ea47b62b83f211b99a"
     },
     {
-      "bytes": 452,
+      "bytes": 3229,
       "path": "references/calibration.md",
-      "sha256": "d20a2c9275000e444f40bf42293bd161db3b6a5e0039bdd251a156238dc8b890"
+      "sha256": "3063efc745098d9e5728c9b3b280863b2c1463f63288afedb7933b5d862f1628"
     }
   ],
   "published": false,
@@ -184,5 +184,16 @@
   "source_profile_sha256": "0fe99e5153cafb3c64ebd7e906e19cac36eafa1ba138dc52bc648dd452ee7d86",
   "source_profile_sha256_scope": "original_export_checkout_bytes; Git storage identity is source_profile_git_sha256",
   "source_repository": "https://github.com/zmhhaha/panghu_agent",
-  "source_sha256": "11c0406cf14eb7ee443d87d0f0e16ef5abd1232f89afee042e81b62e843dd274"
+  "source_sha256": "11c0406cf14eb7ee443d87d0f0e16ef5abd1232f89afee042e81b62e843dd274",
+  "authored_review_extension": {
+    "version": "1.1.0",
+    "scope": "Conditional visual character motion criteria in supplied ordered production samples; original extracted guidance and baseline files unchanged.",
+    "criteria_files": [
+      "references/calibration.md",
+      "references/positive-cases.md",
+      "references/negative-cases.md"
+    ],
+    "output_contract_changed": false,
+    "sampling_budget_changed": false
+  }
 }

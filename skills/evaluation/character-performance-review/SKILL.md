@@ -2,7 +2,7 @@
 name: character-performance-review
 description: Evaluate acting, body mechanics, expression changes and prop contact in ordered samples from a character rehearsal. Use alongside visual-aesthetics-review before the production shot.
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # Character performance review
@@ -12,3 +12,5 @@ Apply [the performance criteria](references/guidance.md) to supplied rehearsal s
 Use [calibration](references/calibration.md), [positive cases](references/positive-cases.md) and [negative cases](references/negative-cases.md) to distinguish a required fix from a preference or missing evidence. The exercises are synthetic. Use only the samples from the current task for findings. The host controls the result contract and adoption.
 
 Score style recognizability, execution and applicable pixel craft separately against the brief and supplied project evidence. Keep the three ratings in the existing summary. Require a correction or a specific missing view whenever an applicable requirement falls below the minimum.
+
+Judge joints, contact, occlusion and natural acting from ordered visible evidence. Native character actions, custom drawing and other equivalent implementations are admissible. Missing pose reports do not establish a defect. Keep the existing fields, style scores, evidence limits and host-controlled sampling budget.

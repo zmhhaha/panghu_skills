@@ -1,19 +1,19 @@
 {
   "schema": "panghu.skills.authored-provenance.v1",
   "skill_id": "character-performance-review",
-  "version": "1.2.0",
-  "authored_scope": "Inspect acting, body mechanics and contact in supplied rehearsal samples. Evaluate style recognizability, execution and applicable pixel craft against the brief and reference. Distinguish evidence gaps, technical faults and visible mismatches. Preserve understated expressions when supported by context.",
+  "version": "1.3.0",
+  "authored_scope": "Inspect acting, body mechanics and contact in supplied rehearsal samples. Evaluate style recognizability, execution and applicable pixel craft against the brief and reference. Distinguish evidence gaps, technical faults and visible mismatches. Preserve understated expressions when supported by context. Visual evidence of joints, contact and collision, occlusion layers and natural acting; accept equivalent implementations without requiring pose reports, and preserve evidence gaps and revision scope.",
   "runtime_connected": false,
   "outputs": [
     {
       "path": "SKILL.md",
-      "sha256": "bc320d0727e90fb2c1176a9a306c7cd1cecc3bd82d923f9fda0fecd3cf2603b4",
-      "bytes": 1305
+      "sha256": "97b0ccdf6a25a190e962c56c74e0325ce177b1bc9c5ccf6d9f6fa3c0db867f1c",
+      "bytes": 1624
     },
     {
       "path": "references/guidance.md",
-      "sha256": "d90b44b853a161d54251de25515bfda6940781a94fcf0c35314816b3e12a58e5",
-      "bytes": 7940
+      "sha256": "8c676cdd489ad37a77696f5b0b1200f6732a0d6a3becec35078345f993f13798",
+      "bytes": 9292
     },
     {
       "path": "references/positive-cases.md",
@@ -27,8 +27,8 @@
     },
     {
       "path": "references/calibration.md",
-      "sha256": "177c98b472e4a9f1a161b76542a1c2a719829bea83ba8789b35ac7dca853a7b4",
-      "bytes": 1660
+      "sha256": "2165a11051b10254474a26e788dda2899c3bd11aefde625172d34c466c6edb88",
+      "bytes": 2595
     }
   ]
 }
