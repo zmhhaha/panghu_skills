@@ -180,8 +180,8 @@
       "files": [
         {
           "path": "skills/evaluation/production-review/provenance.json",
-          "sha256": "d854490683c25244ba7a7df5df6032c83350fee35c0a25bfebed69b4ed9724de",
-          "bytes": 7774
+          "sha256": "60b806940463e64b74d17f833c5080d554307da7e3831512334864d3504715d1",
+          "bytes": 7988
         },
         {
           "path": "skills/evaluation/production-review/references/guidance.md",
@@ -190,26 +190,26 @@
         },
         {
           "path": "skills/evaluation/production-review/SKILL.md",
-          "sha256": "88c02a5ef12ea91efbec2421685113f33fa5244085a56883e6fd8f071204baca",
-          "bytes": 1098
+          "sha256": "454f8c78298889e33b484eeef93dc79227a2724dde95a2ed84922d571539e9ca",
+          "bytes": 1362
         },
         {
           "path": "skills/evaluation/production-review/references/positive-cases.md",
-          "sha256": "68e647242acfaa08fed490491e0d88c35007e444381cd508e474186f10e1217d",
-          "bytes": 971
+          "sha256": "52c6e45e0c771f5c30d4a962e3e5c7bf178c7bb25f1292c1e4c684fa9de10f46",
+          "bytes": 1398
         },
         {
           "path": "skills/evaluation/production-review/references/negative-cases.md",
-          "sha256": "634dc7a584d0b2eb29b79fd7883e233aa7fc6995bb1997ea47b62b83f211b99a",
-          "bytes": 1003
+          "sha256": "93a08e8b6ff3a9501ffe54a2554fc0ac136cea6d0b245381b247875faa5514cb",
+          "bytes": 1500
         },
         {
           "path": "skills/evaluation/production-review/references/calibration.md",
-          "sha256": "3063efc745098d9e5728c9b3b280863b2c1463f63288afedb7933b5d862f1628",
-          "bytes": 3229
+          "sha256": "341021eec69d85a04b9777a0047626f4cf7faa208431f7b1ad3cbb48f765e9de",
+          "bytes": 6061
         }
       ],
-      "version": "1.1.0"
+      "version": "1.2.0"
     },
     {
       "id": "narration-blind-review",
@@ -438,38 +438,38 @@
       "business_group": "formal-production",
       "path": "skills/evaluation/character-performance-review",
       "content_origin": "authored",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "runtime_connected": false,
       "files": [
         {
           "path": "skills/evaluation/character-performance-review/provenance.json",
-          "sha256": "5b3dcd6191ecdcd5ef3700abdfe94b281fd4430f16c9ad206ce7da7efdd7a000",
-          "bytes": 1484
+          "sha256": "040ac2c6d69acfe0f856e00dc171e4eaaa55483c5222980325586d0c6065e0cd",
+          "bytes": 1699
         },
         {
           "path": "skills/evaluation/character-performance-review/SKILL.md",
-          "sha256": "97b0ccdf6a25a190e962c56c74e0325ce177b1bc9c5ccf6d9f6fa3c0db867f1c",
-          "bytes": 1624
+          "sha256": "ee2ee5017916e013070e7adcb16223aaf9c88c6f3a04eab593827dcaf0f32ef1",
+          "bytes": 1888
         },
         {
           "path": "skills/evaluation/character-performance-review/references/guidance.md",
-          "sha256": "8c676cdd489ad37a77696f5b0b1200f6732a0d6a3becec35078345f993f13798",
-          "bytes": 9292
+          "sha256": "a5e08d2f819afbc13556356798cf5080a7f7ccd6d17439101f3360e53fe1833f",
+          "bytes": 11515
         },
         {
           "path": "skills/evaluation/character-performance-review/references/positive-cases.md",
-          "sha256": "1293e1cdfdc3f1a898e1fdf3e90573c2d927e2dc8183d52b346c2fa259bdf542",
-          "bytes": 967
+          "sha256": "dd9bf78cb4c8b8211a840dfe12bf331c12130db1965b5cd03df9bd1691f87c83",
+          "bytes": 1394
         },
         {
           "path": "skills/evaluation/character-performance-review/references/negative-cases.md",
-          "sha256": "d389345d6cbcded446ae628f669a3ed0c98735ef7aa009c8cdae906505c8c6b3",
-          "bytes": 1110
+          "sha256": "9bed43a36122621b39cd6ab32a4a3ba3f9928e7cf3ae9e8d10f4ba491f5020f9",
+          "bytes": 1607
         },
         {
           "path": "skills/evaluation/character-performance-review/references/calibration.md",
-          "sha256": "2165a11051b10254474a26e788dda2899c3bd11aefde625172d34c466c6edb88",
-          "bytes": 2595
+          "sha256": "b77f1ab670b5e2f23b3eb87b0f9f518df37760ba6ca49db86b038b897e87411a",
+          "bytes": 3204
         }
       ]
     }

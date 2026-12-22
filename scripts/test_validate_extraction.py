@@ -87,5 +87,23 @@ class CatalogChecks(unittest.TestCase):
                     self.assertIn(marker, document)
 
 
+    def test_structural_review_contract_reaches_runtime_material(self):
+        for skill, runtime in (('character-performance-review', 'guidance.md'),
+                               ('production-review', 'calibration.md')):
+            with self.subTest(skill=skill):
+                root = audit.ROOT / self.rows[skill]['path']
+                text = audit.file(root, 'references/' + runtime).decode('utf8')
+                for requirement in ('【人物结构】', '`problem`', 'schema and fields unchanged',
+                                    'authorized review scope', 'camera motion',
+                                    'missing frames', 'pen-only check', 'book turning',
+                                    'without prescribing an implementation'):
+                    self.assertIn(requirement, text)
+                for case in ('calibration', 'positive-cases', 'negative-cases'):
+                    evidence = audit.file(root, 'references/' + case + '.md').decode('utf8')
+                    self.assertIn('Synthetic', evidence)
+                    self.assertIn('pen', evidence)
+                # Original formal review extraction remains byte-verified by the auditor.
+                audit.verify(root, self.rows[skill])
+
 if __name__ == '__main__':
     unittest.main()

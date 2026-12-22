@@ -51,9 +51,9 @@
   "model_requests": 0,
   "outputs": [
     {
-      "bytes": 1098,
+      "bytes": 1362,
       "path": "SKILL.md",
-      "sha256": "88c02a5ef12ea91efbec2421685113f33fa5244085a56883e6fd8f071204baca"
+      "sha256": "454f8c78298889e33b484eeef93dc79227a2724dde95a2ed84922d571539e9ca"
     },
     {
       "bytes": 1995,
@@ -61,19 +61,19 @@
       "sha256": "6da49dc59bc4072e1c53d9a0a751fe6bfd9beae3aa42973d0563199779774877"
     },
     {
-      "bytes": 971,
+      "bytes": 1398,
       "path": "references/positive-cases.md",
-      "sha256": "68e647242acfaa08fed490491e0d88c35007e444381cd508e474186f10e1217d"
+      "sha256": "52c6e45e0c771f5c30d4a962e3e5c7bf178c7bb25f1292c1e4c684fa9de10f46"
     },
     {
-      "bytes": 1003,
+      "bytes": 1500,
       "path": "references/negative-cases.md",
-      "sha256": "634dc7a584d0b2eb29b79fd7883e233aa7fc6995bb1997ea47b62b83f211b99a"
+      "sha256": "93a08e8b6ff3a9501ffe54a2554fc0ac136cea6d0b245381b247875faa5514cb"
     },
     {
-      "bytes": 3229,
+      "bytes": 6061,
       "path": "references/calibration.md",
-      "sha256": "3063efc745098d9e5728c9b3b280863b2c1463f63288afedb7933b5d862f1628"
+      "sha256": "341021eec69d85a04b9777a0047626f4cf7faa208431f7b1ad3cbb48f765e9de"
     }
   ],
   "published": false,
@@ -186,8 +186,8 @@
   "source_repository": "https://github.com/zmhhaha/panghu_agent",
   "source_sha256": "11c0406cf14eb7ee443d87d0f0e16ef5abd1232f89afee042e81b62e843dd274",
   "authored_review_extension": {
-    "version": "1.1.0",
-    "scope": "Conditional visual character motion criteria in supplied ordered production samples; original extracted guidance and baseline files unchanged.",
+    "version": "1.2.0",
+    "scope": "Conditional visual character motion criteria in supplied ordered production samples; original extracted guidance and baseline files unchanged. Distinguish local action defects from evidenced recurring character structure; preserve selected-issue scope, mark only structural problem text, and report cross-action evidence gaps without global repair claims.",
     "criteria_files": [
       "references/calibration.md",
       "references/positive-cases.md",

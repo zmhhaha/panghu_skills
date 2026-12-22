@@ -1,34 +1,34 @@
 {
   "schema": "panghu.skills.authored-provenance.v1",
   "skill_id": "character-performance-review",
-  "version": "1.3.0",
-  "authored_scope": "Inspect acting, body mechanics and contact in supplied rehearsal samples. Evaluate style recognizability, execution and applicable pixel craft against the brief and reference. Distinguish evidence gaps, technical faults and visible mismatches. Preserve understated expressions when supported by context. Visual evidence of joints, contact and collision, occlusion layers and natural acting; accept equivalent implementations without requiring pose reports, and preserve evidence gaps and revision scope.",
+  "version": "1.4.0",
+  "authored_scope": "Inspect acting, body mechanics and contact in supplied rehearsal samples. Evaluate style recognizability, execution and applicable pixel craft against the brief and reference. Distinguish evidence gaps, technical faults and visible mismatches. Preserve understated expressions when supported by context. Visual evidence of joints, contact and collision, occlusion layers and natural acting; accept equivalent implementations without requiring pose reports, and preserve evidence gaps and revision scope. Distinguish local action defects from evidenced recurring character structure; preserve selected-issue scope, mark only structural problem text, and report cross-action evidence gaps without global repair claims.",
   "runtime_connected": false,
   "outputs": [
     {
       "path": "SKILL.md",
-      "sha256": "97b0ccdf6a25a190e962c56c74e0325ce177b1bc9c5ccf6d9f6fa3c0db867f1c",
-      "bytes": 1624
+      "sha256": "ee2ee5017916e013070e7adcb16223aaf9c88c6f3a04eab593827dcaf0f32ef1",
+      "bytes": 1888
     },
     {
       "path": "references/guidance.md",
-      "sha256": "8c676cdd489ad37a77696f5b0b1200f6732a0d6a3becec35078345f993f13798",
-      "bytes": 9292
+      "sha256": "a5e08d2f819afbc13556356798cf5080a7f7ccd6d17439101f3360e53fe1833f",
+      "bytes": 11515
     },
     {
       "path": "references/positive-cases.md",
-      "sha256": "1293e1cdfdc3f1a898e1fdf3e90573c2d927e2dc8183d52b346c2fa259bdf542",
-      "bytes": 967
+      "sha256": "dd9bf78cb4c8b8211a840dfe12bf331c12130db1965b5cd03df9bd1691f87c83",
+      "bytes": 1394
     },
     {
       "path": "references/negative-cases.md",
-      "sha256": "d389345d6cbcded446ae628f669a3ed0c98735ef7aa009c8cdae906505c8c6b3",
-      "bytes": 1110
+      "sha256": "9bed43a36122621b39cd6ab32a4a3ba3f9928e7cf3ae9e8d10f4ba491f5020f9",
+      "bytes": 1607
     },
     {
       "path": "references/calibration.md",
-      "sha256": "2165a11051b10254474a26e788dda2899c3bd11aefde625172d34c466c6edb88",
-      "bytes": 2595
+      "sha256": "b77f1ab670b5e2f23b3eb87b0f9f518df37760ba6ca49db86b038b897e87411a",
+      "bytes": 3204
     }
   ]
 }
